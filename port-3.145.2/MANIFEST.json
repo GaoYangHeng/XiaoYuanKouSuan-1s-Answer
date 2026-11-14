@@ -1,0 +1,91 @@
+{
+  "apk": {
+    "file": "release/xiaoyuan-kousuan-1s-answer-3.145.2-before-honor.apk",
+    "size": 88906042,
+    "md5": "bfe2417ba71bb639dbfe73893930fe41",
+    "sha256": "40c3aa74aa650cf626b5d58249142f6b200ec07ed235b20994ad1198ec0f510a",
+    "package": "com.fenbi.android.leo",
+    "versionName": "3.145.2",
+    "versionCode": 31450299,
+    "built": "2026-11-12 12:15 (Asia/Shanghai)",
+    "signing": {
+      "keystore": "pktest.jks (alias pktest); archived under data/keystore/",
+      "certificate_dn": "CN=Test, OU=v53, O=local, L=local",
+      "certificate_sha256_prefix": "330cbb51",
+      "schemes": "v2+v3 (v1 off, v4 off)"
+    }
+  },
+  "vs_official_base_apk": {
+    "added": [
+      "classes9.dex"
+    ],
+    "removed": [
+      "META-INF/FENBI.RSA",
+      "META-INF/FENBI.SF",
+      "META-INF/MANIFEST.MF"
+    ],
+    "modified": [
+      "classes3.dex",
+      "classes7.dex",
+      "lib/arm64-v8a/libRequestEncoder.so"
+    ]
+  },
+  "entries": {
+    "classes3.dex": {
+      "size": 13027508,
+      "sha256": "5ed617c619bf55dbd42fa4a6dcdaac12188dabb0cb2ccd2d7a814514e42a3909"
+    },
+    "classes7.dex": {
+      "size": 10733680,
+      "sha256": "87a22950d63f13dbc7a90f488ea22e9e781e22cbff171c80a63161a80d33605b"
+    },
+    "classes9.dex": {
+      "size": 83400,
+      "sha256": "57b91733f50ed84f160b602fd3142a1f179cd74ecbb5df96c995b55d9df4453a"
+    },
+    "lib/arm64-v8a/libRequestEncoder.so": {
+      "size": 919648,
+      "sha256": "a1aef1fade4f4b5f6132e33d0e756713608f25df604d787ab31ce6d501e33ce1"
+    },
+    "AndroidManifest.xml": {
+      "size": 167732,
+      "sha256": "da44aeb94a2ddd1369617f7eead5407590cc223b9bf6149547503c2ce95923d4"
+    }
+  },
+  "so_patch": {
+    "offset": "0x626ec",
+    "bytes": "15008052",
+    "meaning": "movz w21,#0 -> sign delta=0"
+  },
+  "smali_changes": {
+    "classes3": {
+      "modified": [
+        "com/fenbi/android/leo/login/ui/LoginChannelListView.smali",
+        "com/fenbi/android/leo/vip/study/group/study/web/StartResourceExerciseBean.smali",
+        "do/b.smali",
+        "lp/o.smali",
+        "lr/v.smali"
+      ],
+      "added": [],
+      "removed": []
+    },
+    "classes7": {
+      "modified": [
+        "com/yuanfudao/android/leo/webview/ui/activity/SimpleWebAppFireworkActivity.smali",
+        "io/sentry/Sentry.smali",
+        "su0/a.smali",
+        "wt0/a.smali"
+      ],
+      "added": [],
+      "removed": []
+    },
+    "classes9_new_files": 39
+  },
+  "java_sources": [
+    "PkAnswerEngine.java",
+    "PkFloatButton.java",
+    "PkHelper.java",
+    "PkSettings.java",
+    "PkSettingsDialog.java"
+  ]
+}

@@ -2,6 +2,28 @@
 
 本项目所有成品 APK 的版本变更记录。旧版本文件永久保留在 [`release/`](release/) 目录，不做删除。
 
+## [3.145.2 稳定版归档] — 2026-11-14
+
+> 完整资料见 [`port-3.145.2/`](port-3.145.2/README.md) 与
+> [超详细技术报告](port-3.145.2/TECHNICAL_REPORT.md)。
+> **已知该版本登录进不去，未修复**；本次是留档与回退基线，不是可直接使用的发布版。
+
+- 成品 [`release/xiaoyuan-kousuan-1s-answer-3.145.2-before-honor.apk`](release/xiaoyuan-kousuan-1s-answer-3.145.2-before-honor.apk)：
+  MD5 `bfe2417ba71bb639dbfe73893930fe41`，88,906,042 B，9 dex，`pktest.jks` v2+v3。
+  这是「为兼容荣耀安全组件做 A 方案 / 换证书 / 合并 dex」之前的最后一个版本。
+- 对照包 [`release/control_resigned_only.apk`](release/control_resigned_only.apk)：
+  官方 `base.apk` 6,974 条目逐字节零改动，仅用 `leomath.jks` 重签，用于隔离「仅重签名」变量。
+- 功能：1v1 / 8 人竞速（含 `school-season-match.html`）/ 道具乱斗（`item-oral.html`）/ 巅峰对决四种模式；
+  `ZERO_WAIT_JS` 掐掉切题等待、多点弯曲手写笔迹；沙箱 20/20 全对，整局 1.0~1.7 s。
+- 安全：清除全部木马画像（落盘 / XHR+fetch 劫持 / cookie / localStorage / 设备指纹上报），
+  classes9 从 96,404 → 83,400 B；但 `pktest.jks` 被腾讯 TAV（库 `20261111B`）判
+  `a.gray.BulimiaTGen.f` / 303 病毒，改 vc 与 dexsha1 均无效，唯一变量是证书。
+- 未解：换证书后身份类接口 `user-devices` 417（`x-block-by=solar-encoder`）→ `auth/sms` 401，
+  前端把 401 映射成本地硬编码文案「验证码错误」。sign 算法、时间戳、版本、so 均已排除。
+- 归档：实际编译的 Java 源、核心构建脚本、相对官方的 smali 改动与 unified diff、
+  稳定版 9 dex + 官方 8 dex 全量反编译、H5 线上包样本、四路独立审计原始报告、
+  native 反汇编、189 张真机截图与全部运行日志。一次性测试脚本按要求未收录，其结论写入报告。
+
 ## [3.143.1] — 2026-09-26
 
 成品：[`release/xiaoyuan-kousuan-1s-answer-3.143.1.apk`](release/xiaoyuan-kousuan-1s-answer-3.143.1.apk)（约 87 MB）
