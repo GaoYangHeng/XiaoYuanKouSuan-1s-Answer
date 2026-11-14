@@ -1,0 +1,220 @@
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+--------- beginning of main
+11-11 09:25:14.076 I/PkHelper( 7137): FLOW GET 417 https://xyks.yuanfudao.com/leo-ai-chat/android/ai-companion/recommend?type=206&_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=cc94acc7d730ad1ab0cafd22675ca3cc
+11-11 09:25:14.076 I/PkHelper( 7137): ERROR 417 https://xyks.yuanfudao.com/leo-ai-chat/android/ai-companion/recommend?type=206&_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=cc94acc7d730ad1ab0cafd22675ca3cc BODY={"timestamp":1794360314532,"status":417,"message":"No message available"}
+11-11 09:25:14.076 I/PkHelper( 7137): FLOW GET 417 https://xyks.yuanfudao.com/leo-mis/android/conf/oaid-cert?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=3f9b9984bd34df2dc9d47d5a40d3fe9d
+11-11 09:25:14.077 I/PkHelper( 7137): ERROR 417 https://xyks.yuanfudao.com/leo-mis/android/conf/oaid-cert?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=3f9b9984bd34df2dc9d47d5a40d3fe9d BODY={"timestamp":1794360314536,"status":417,"message":"No message available"}
+11-11 09:25:14.078 I/PkHelper( 7137): FLOW GET 400 https://xyks.yuanfudao.com/leo-goblin-mall/android/goods/click-read/display?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=4023ee50bd08857e496effaf5b27ccc7
+11-11 09:25:14.079 I/PkHelper( 7137): ERROR 400 https://xyks.yuanfudao.com/leo-goblin-mall/android/goods/click-read/display?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=4023ee50bd08857e496effaf5b27ccc7 BODY={"timestamp":1794360314537,"status":400,"message":"param [version] is invalid"}
+11-11 09:25:14.079 I/PkHelper( 7137): FLOW GET 417 https://xyks.yuanfudao.com/leo-reward/android/task/hp?xiaoxueId=0&_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=9c285d3eb39f979d2c02e35a13c5ae7b
+11-11 09:25:14.079 I/PkHelper( 7137): ERROR 417 https://xyks.yuanfudao.com/leo-reward/android/task/hp?xiaoxueId=0&_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=9c285d3eb39f979d2c02e35a13c5ae7b BODY={"timestamp":1794360314531,"status":417,"message":"No message available"}
+11-11 09:25:14.111 I/PkHelper( 7137): FLOW GET 200 https://ke.yuanfudao.com/tutor-app-version/android/app-versions/history/611?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=9437d4f9a2d05e6dcf6f5f3546ac3a67
+11-11 09:25:14.128 I/PkHelper( 7137): FLOW POST 417 https://xyks.yuanfudao.com/leo-auth/android/user-devices?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=d48142689b247c3c5014a9c0fa6604d0
+11-11 09:25:14.128 I/PkHelper( 7137): REQ POST https://xyks.yuanfudao.com/leo-auth/android/user-devices?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=d48142689b247c3c5014a9c0fa6604d0
+11-11 09:25:14.128 I/PkHelper( 7137): REQH leo-client-trace-id=q2y1xz0g5217a428wixq
+11-11 09:25:14.128 I/PkHelper( 7137): REQH default-namespace-sw8=MQ==-cTJ5MXh6MGc1MjE3YTQyOHdpeHE=-MA==-0-X19PX1JfVF9f-UF9J-UF9F-SV9Q
+11-11 09:25:14.128 I/PkHelper( 7137): REQH User-Agent=Leo/null (HONORELZ-AN10; Android 14; Scale/3.00)
+11-11 09:25:14.128 I/PkHelper( 7137): REQH X-XYKS-REQ-TIMESTAMP=1794360314554
+11-11 09:25:14.128 I/PkHelper( 7137): REQH X-XYKS-REQ-NETWORK-ENV=wifi
+11-11 09:25:14.128 I/PkHelper( 7137): REQH x-shepherd-did=
+11-11 09:25:14.128 I/PkHelper( 7137): REQH x-shepherd-sessionid=0
+11-11 09:25:14.128 I/PkHelper( 7137): REQBODY len=678 b64=ZGV2aWNlPUFrQk9mWGN3JTJCTzBKb3BGciUyQlAyUlpNSFVtb0xhSHJ5dWVlbnhjQVJsaE5aWUFKZThQaE16cWltTXpJS0dQeWJ5NTg3dkt3V2hUbjNTSVpQN2dEMnc1bUNsSDBQMXVyeTNoWGhHTzk3RmxSb0NvMEVFJTJGSG55WmdwOG1BQlhGQldvWGpYekpUYyUyRlE5RnVDc2EwTjNuS0kxdFolMkJhQW5oYmFlVkZBNFBCcFlwWDAlM0QmZGV2aWNlSW5mbz0lN0IlMjJpZCUyMiUzQSUyMlppclJXb0xFaGZsJTJCQ2JyRGNhclI2ZkJyOGZBQVZqTyUyQmcyanZwQXQyN1VYaGJSSCUyQnh4M2Jsbk1ocFJHSGMycUVmcTBXNndHOW56M3RvejdpM0hMdkhKd3VUV2RISjJmMXBwellMbDJUZU9yeW1OZVE5cWIyMkNhZSU1QyUyRlZRRzg3S3NJbDV6S1hIWVA0Y2lRWnElMkJSWWZ5UHpKTjI0SWhQeldEVDRlc1JnSjNadUUlM0QlMjIlMkMlMjJicmFuZCUyMiUzQSUyMkhPTk9SJTIyJTJDJTIyZGV2aWNlJTIyJTNBJTIySE5FTFolMjIlMkMlMjJtb2RlbCUyMiUzQSUyMkVMWi1BTjEwJTIyJTJDJTIyc2RrJTIyJTNBMzQlMkMlMjJob3N0JTIyJTNBJTIyY24tYmotdHktYXoyLTA2MjdjOWQzYTE3NjM3MTA0NTM4ODctN2Q1NGM4N2RkYy1zcmsyOSUyMiUyQyUyMnJvbSUy
+11-11 09:25:14.129 I/PkHelper( 7137): RESP 417 https://xyks.yuanfudao.com/leo-auth/android/user-devices?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=d48142689b247c3c5014a9c0fa6604d0
+11-11 09:25:14.129 I/PkHelper( 7137): RESPH server=openresty
+11-11 09:25:14.129 I/PkHelper( 7137): RESPH date=Wed, 11 Nov 2026 01:25:14 GMT
+11-11 09:25:14.129 I/PkHelper( 7137): RESPH content-type=application/json;charset=UTF-8
+11-11 09:25:14.129 I/PkHelper( 7137): RESPH x-yfd-trace-id=q2y1xz0g5217a428wixq
+11-11 09:25:14.129 I/PkHelper( 7137): RESPH last-modified=Wed, 11 Nov 2026 01:25:14 GMT
+11-11 09:25:14.129 I/PkHelper( 7137): RESPH x-block-by=solar-encoder
+11-11 09:25:14.129 I/PkHelper( 7137): RESPH x-envoy-upstream-service-time=7
+11-11 09:25:14.129 I/PkHelper( 7137): RESPH x-yfd-service=leo-auth
+11-11 09:25:14.129 I/PkHelper( 7137): RESPH x-yfd-backend=gateway
+11-11 09:25:14.129 I/PkHelper( 7137): RESPH x-yfd-backend-ns=gw-vhost-online
+11-11 09:25:14.129 I/PkHelper( 7137): CPU_ABI=arm64-v8a CPU_ABI2=
+11-11 09:25:14.129 I/PkHelper( 7137): HW=qcom BOARD=ELZ DEVICE=HNELZ PRODUCT=ELZ-AN10
+11-11 09:25:14.129 I/PkHelper( 7137): BRAND=HONOR MODEL=ELZ-AN10 MFG=HONOR
+11-11 09:25:14.129 I/PkHelper( 7137): Settings.Secure android_id=2e3bc421f2fdc3a6
+11-11 09:25:14.129 I/PkHelper( 7137): i3 err java.lang.ClassNotFoundException: nr.i3
+11-11 09:25:14.129 I/PkHelper( 7137): ERROR 417 https://xyks.yuanfudao.com/leo-auth/android/user-devices?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=d48142689b247c3c5014a9c0fa6604d0 BODY={"timestamp":1794360314595,"status":417,"message":"No message available"}
+11-11 09:25:14.159 I/PkHelper( 7137): FLOW GET 417 https://xyks.yuanfudao.com/leo-reward/android/task/hp?xiaoxueId=0&_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=9c285d3eb39f979d2c02e35a13c5ae7b
+11-11 09:25:14.159 I/PkHelper( 7137): ERROR 417 https://xyks.yuanfudao.com/leo-reward/android/task/hp?xiaoxueId=0&_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=9c285d3eb39f979d2c02e35a13c5ae7b BODY={"timestamp":1794360314620,"status":417,"message":"No message available"}
+11-11 09:25:14.160 I/PkHelper( 7137): FLOW GET 417 https://xyks.yuanfudao.com/leo-ai-chat/android/ai-companion/recommend?type=206&_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=cc94acc7d730ad1ab0cafd22675ca3cc
+11-11 09:25:14.160 I/PkHelper( 7137): ERROR 417 https://xyks.yuanfudao.com/leo-ai-chat/android/ai-companion/recommend?type=206&_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=cc94acc7d730ad1ab0cafd22675ca3cc BODY={"timestamp":1794360314621,"status":417,"message":"No message available"}
+11-11 09:25:14.162 I/PkHelper( 7137): FLOW GET 417 https://xyks.yuanfudao.com/leo-mis/android/conf/oaid-cert?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=3f9b9984bd34df2dc9d47d5a40d3fe9d
+11-11 09:25:14.163 I/PkHelper( 7137): ERROR 417 https://xyks.yuanfudao.com/leo-mis/android/conf/oaid-cert?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=3f9b9984bd34df2dc9d47d5a40d3fe9d BODY={"timestamp":1794360314621,"status":417,"message":"No message available"}
+11-11 09:25:14.174 I/PkHelper( 7137): FLOW GET 400 https://ke.yuanfudao.com/tutor-app-version/android/app-versions/current?_productId=611&YFD_U=-1747345602049503663&isArm64=true&_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=f6f032966ed261223ce51125cd962552
+11-11 09:25:14.174 I/PkHelper( 7137): ERROR 400 https://ke.yuanfudao.com/tutor-app-version/android/app-versions/current?_productId=611&YFD_U=-1747345602049503663&isArm64=true&_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=f6f032966ed261223ce51125cd962552 BODY={"timestamp":1794360314630,"status":400,"message":"error version format"}
+11-11 09:25:14.209 I/PkHelper( 7137): FLOW POST 417 https://xyks.yuanfudao.com/leo-auth/android/user-devices?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=d48142689b247c3c5014a9c0fa6604d0
+11-11 09:25:14.210 I/PkHelper( 7137): REQ POST https://xyks.yuanfudao.com/leo-auth/android/user-devices?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=d48142689b247c3c5014a9c0fa6604d0
+11-11 09:25:14.210 I/PkHelper( 7137): REQH leo-client-trace-id=q2y1xz0g5217a428wixq
+11-11 09:25:14.210 I/PkHelper( 7137): REQH default-namespace-sw8=MQ==-cTJ5MXh6MGc1MjE3YTQyOHdpeHE=-MA==-0-X19PX1JfVF9f-UF9J-UF9F-SV9Q
+11-11 09:25:14.210 I/PkHelper( 7137): REQH User-Agent=Leo/null (HONORELZ-AN10; Android 14; Scale/3.00)
+11-11 09:25:14.210 I/PkHelper( 7137): REQH X-XYKS-REQ-TIMESTAMP=1794360314612
+11-11 09:25:14.210 I/PkHelper( 7137): REQH X-XYKS-REQ-NETWORK-ENV=wifi
+11-11 09:25:14.210 I/PkHelper( 7137): REQH x-shepherd-did=
+11-11 09:25:14.210 I/PkHelper( 7137): REQH x-shepherd-sessionid=0
+11-11 09:25:14.210 I/PkHelper( 7137): REQBODY len=678 b64=ZGV2aWNlPUFrQk9mWGN3JTJCTzBKb3BGciUyQlAyUlpNSFVtb0xhSHJ5dWVlbnhjQVJsaE5aWUFKZThQaE16cWltTXpJS0dQeWJ5NTg3dkt3V2hUbjNTSVpQN2dEMnc1bUNsSDBQMXVyeTNoWGhHTzk3RmxSb0NvMEVFJTJGSG55WmdwOG1BQlhGQldvWGpYekpUYyUyRlE5RnVDc2EwTjNuS0kxdFolMkJhQW5oYmFlVkZBNFBCcFlwWDAlM0QmZGV2aWNlSW5mbz0lN0IlMjJpZCUyMiUzQSUyMlppclJXb0xFaGZsJTJCQ2JyRGNhclI2ZkJyOGZBQVZqTyUyQmcyanZwQXQyN1VYaGJSSCUyQnh4M2Jsbk1ocFJHSGMycUVmcTBXNndHOW56M3RvejdpM0hMdkhKd3VUV2RISjJmMXBwellMbDJUZU9yeW1OZVE5cWIyMkNhZSU1QyUyRlZRRzg3S3NJbDV6S1hIWVA0Y2lRWnElMkJSWWZ5UHpKTjI0SWhQeldEVDRlc1JnSjNadUUlM0QlMjIlMkMlMjJicmFuZCUyMiUzQSUyMkhPTk9SJTIyJTJDJTIyZGV2aWNlJTIyJTNBJTIySE5FTFolMjIlMkMlMjJtb2RlbCUyMiUzQSUyMkVMWi1BTjEwJTIyJTJDJTIyc2RrJTIyJTNBMzQlMkMlMjJob3N0JTIyJTNBJTIyY24tYmotdHktYXoyLTA2MjdjOWQzYTE3NjM3MTA0NTM4ODctN2Q1NGM4N2RkYy1zcmsyOSUyMiUyQyUyMnJvbSUy
+11-11 09:25:14.210 I/PkHelper( 7137): RESP 417 https://xyks.yuanfudao.com/leo-auth/android/user-devices?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=d48142689b247c3c5014a9c0fa6604d0
+11-11 09:25:14.210 I/PkHelper( 7137): RESPH server=openresty
+11-11 09:25:14.210 I/PkHelper( 7137): RESPH date=Wed, 11 Nov 2026 01:25:14 GMT
+11-11 09:25:14.210 I/PkHelper( 7137): RESPH content-type=application/json;charset=UTF-8
+11-11 09:25:14.210 I/PkHelper( 7137): RESPH x-yfd-trace-id=q2y1xz0g5217a428wixq
+11-11 09:25:14.210 I/PkHelper( 7137): RESPH last-modified=Wed, 11 Nov 2026 01:25:14 GMT
+11-11 09:25:14.210 I/PkHelper( 7137): RESPH x-block-by=solar-encoder
+11-11 09:25:14.210 I/PkHelper( 7137): RESPH x-envoy-upstream-service-time=7
+11-11 09:25:14.210 I/PkHelper( 7137): RESPH x-yfd-service=leo-auth
+11-11 09:25:14.210 I/PkHelper( 7137): RESPH x-yfd-backend=gateway
+11-11 09:25:14.210 I/PkHelper( 7137): RESPH x-yfd-backend-ns=gw-vhost-online
+11-11 09:25:14.210 I/PkHelper( 7137): CPU_ABI=arm64-v8a CPU_ABI2=
+11-11 09:25:14.210 I/PkHelper( 7137): HW=qcom BOARD=ELZ DEVICE=HNELZ PRODUCT=ELZ-AN10
+11-11 09:25:14.210 I/PkHelper( 7137): BRAND=HONOR MODEL=ELZ-AN10 MFG=HONOR
+11-11 09:25:14.211 I/PkHelper( 7137): Settings.Secure android_id=2e3bc421f2fdc3a6
+11-11 09:25:14.211 I/PkHelper( 7137): i3 err java.lang.ClassNotFoundException: nr.i3
+11-11 09:25:14.211 I/PkHelper( 7137): ERROR 417 https://xyks.yuanfudao.com/leo-auth/android/user-devices?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=d48142689b247c3c5014a9c0fa6604d0 BODY={"timestamp":1794360314676,"status":417,"message":"No message available"}
+11-11 09:25:14.243 I/PkHelper( 7137): FLOW GET 417 https://xyks.yuanfudao.com/leo-mis/android/conf/oaid-cert?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=3f9b9984bd34df2dc9d47d5a40d3fe9d
+11-11 09:25:14.243 I/PkHelper( 7137): ERROR 417 https://xyks.yuanfudao.com/leo-mis/android/conf/oaid-cert?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=3f9b9984bd34df2dc9d47d5a40d3fe9d BODY={"timestamp":1794360314703,"status":417,"message":"No message available"}
+11-11 09:25:14.296 I/PkHelper( 7137): FLOW GET 417 https://xyks.yuanfudao.com/leo-mis/android/conf/oaid-cert?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=3f9b9984bd34df2dc9d47d5a40d3fe9d
+11-11 09:25:14.296 I/PkHelper( 7137): ERROR 417 https://xyks.yuanfudao.com/leo-mis/android/conf/oaid-cert?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=3f9b9984bd34df2dc9d47d5a40d3fe9d BODY={"timestamp":1794360314753,"status":417,"message":"No message available"}
+11-11 09:25:14.410 I/PkHelper( 7137): FLOW GET 417 https://xyks.yuanfudao.com/leo-mis/android/conf/oaid-cert?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=3f9b9984bd34df2dc9d47d5a40d3fe9d
+11-11 09:25:14.411 I/PkHelper( 7137): ERROR 417 https://xyks.yuanfudao.com/leo-mis/android/conf/oaid-cert?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=3f9b9984bd34df2dc9d47d5a40d3fe9d BODY={"timestamp":1794360314814,"status":417,"message":"No message available"}
+11-11 09:25:14.462 I/PkHelper( 7137): FLOW GET 417 https://xyks.yuanfudao.com/leo-mis/android/conf/oaid-cert?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=3f9b9984bd34df2dc9d47d5a40d3fe9d
+11-11 09:25:14.463 I/PkHelper( 7137): ERROR 417 https://xyks.yuanfudao.com/leo-mis/android/conf/oaid-cert?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=3f9b9984bd34df2dc9d47d5a40d3fe9d BODY={"timestamp":1794360314923,"status":417,"message":"No message available"}
+11-11 09:25:16.341 I/PkHelper( 7137): FLOW POST 417 https://xyks.yuanfudao.com/leo-auth/android/user-devices?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=d48142689b247c3c5014a9c0fa6604d0
+11-11 09:25:16.341 I/PkHelper( 7137): REQ POST https://xyks.yuanfudao.com/leo-auth/android/user-devices?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=d48142689b247c3c5014a9c0fa6604d0
+11-11 09:25:16.341 I/PkHelper( 7137): REQH leo-client-trace-id=bngkiq4dyfd0yv71hhlx
+11-11 09:25:16.341 I/PkHelper( 7137): REQH default-namespace-sw8=MQ==-Ym5na2lxNGR5ZmQweXY3MWhobHg=-MA==-0-X19PX1JfVF9f-UF9J-UF9F-SV9Q
+11-11 09:25:16.341 I/PkHelper( 7137): REQH User-Agent=Leo/null (HONORELZ-AN10; Android 14; Scale/3.00)
+11-11 09:25:16.341 I/PkHelper( 7137): REQH X-XYKS-REQ-TIMESTAMP=1794360316768
+11-11 09:25:16.341 I/PkHelper( 7137): REQH X-XYKS-REQ-NETWORK-ENV=wifi
+11-11 09:25:16.341 I/PkHelper( 7137): REQH x-shepherd-did=
+11-11 09:25:16.341 I/PkHelper( 7137): REQH x-shepherd-sessionid=0
+11-11 09:25:16.341 I/PkHelper( 7137): REQBODY len=676 b64=ZGV2aWNlPWluMm9BOGpWQWRrT3p2MTNWYSUyRjdKMVEwRG1PVWQ0bHlZSW9Pelo0QWJJN3docnVINncxSiUyQmo3JTJGc0dlS00lMkIzeElLWnVKU2k2dHpIdkF0a2k0VWJUeUd2d21BaXllSSUyRktrY2lTdGlwc0F6bnF4Y2NCNnl4SmE1RyUyQkJ2NUs5NVhkRHFTU1BnOTFBQWljaXFnM0ZXd3BmWU9Jb01vRnkxS0YxQUNKVjJWeDNXdyUzRCZkZXZpY2VJbmZvPSU3QiUyMmlkJTIyJTNBJTIyUElMaklKTzJGZGtMJTVDJTJGdkprMWpNYUZBZEYzTFlmczUydjJsdkdweEhxeGZOWjJpYUpqNCUyQklsOU15NVpmVTg3UjZnQzdwNHNvdGZLUnlLV3VuaEdBSmlOVmNQczF0cDZqVG5FRUZOZm5oZ3lHemlXbXRkQko2Mmlrbk5icDVRSzBhcGxPYyUyQlp6SGhQUVQ4WUtRS2x3VDlRNEZoUEdub21hNTJHSEgybHVyYWtVJTNEJTIyJTJDJTIyYnJhbmQlMjIlM0ElMjJIT05PUiUyMiUyQyUyMmRldmljZSUyMiUzQSUyMkhORUxaJTIyJTJDJTIybW9kZWwlMjIlM0ElMjJFTFotQU4xMCUyMiUyQyUyMnNkayUyMiUzQTM0JTJDJTIyaG9zdCUyMiUzQSUyMmNuLWJqLXR5LWF6Mi0wNjI3YzlkM2ExNzYzNzEwNDUzODg3LTdkNTRjODdkZGMtc3JrMjklMjIlMkMlMjJyb20lMjIl
+11-11 09:25:16.341 I/PkHelper( 7137): RESP 417 https://xyks.yuanfudao.com/leo-auth/android/user-devices?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=d48142689b247c3c5014a9c0fa6604d0
+11-11 09:25:16.341 I/PkHelper( 7137): RESPH server=openresty
+11-11 09:25:16.341 I/PkHelper( 7137): RESPH date=Wed, 11 Nov 2026 01:25:16 GMT
+11-11 09:25:16.341 I/PkHelper( 7137): RESPH content-type=application/json;charset=UTF-8
+11-11 09:25:16.341 I/PkHelper( 7137): RESPH x-yfd-trace-id=bngkiq4dyfd0yv71hhlx
+11-11 09:25:16.341 I/PkHelper( 7137): RESPH last-modified=Wed, 11 Nov 2026 01:25:16 GMT
+11-11 09:25:16.341 I/PkHelper( 7137): RESPH x-block-by=solar-encoder
+11-11 09:25:16.341 I/PkHelper( 7137): RESPH x-envoy-upstream-service-time=6
+11-11 09:25:16.341 I/PkHelper( 7137): RESPH x-yfd-service=leo-auth
+11-11 09:25:16.341 I/PkHelper( 7137): RESPH x-yfd-backend=gateway
+11-11 09:25:16.341 I/PkHelper( 7137): RESPH x-yfd-backend-ns=gw-vhost-online
+11-11 09:25:16.341 I/PkHelper( 7137): CPU_ABI=arm64-v8a CPU_ABI2=
+11-11 09:25:16.341 I/PkHelper( 7137): HW=qcom BOARD=ELZ DEVICE=HNELZ PRODUCT=ELZ-AN10
+11-11 09:25:16.341 I/PkHelper( 7137): BRAND=HONOR MODEL=ELZ-AN10 MFG=HONOR
+11-11 09:25:16.341 I/PkHelper( 7137): Settings.Secure android_id=2e3bc421f2fdc3a6
+11-11 09:25:16.342 I/PkHelper( 7137): i3 err java.lang.ClassNotFoundException: nr.i3
+11-11 09:25:16.342 I/PkHelper( 7137): ERROR 417 https://xyks.yuanfudao.com/leo-auth/android/user-devices?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=d48142689b247c3c5014a9c0fa6604d0 BODY={"timestamp":1794360316802,"status":417,"message":"No message available"}
+11-11 09:25:16.415 I/PkHelper( 7137): FLOW POST 417 https://xyks.yuanfudao.com/leo-auth/android/user-devices?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=d48142689b247c3c5014a9c0fa6604d0
+11-11 09:25:16.416 I/PkHelper( 7137): REQ POST https://xyks.yuanfudao.com/leo-auth/android/user-devices?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=d48142689b247c3c5014a9c0fa6604d0
+11-11 09:25:16.416 I/PkHelper( 7137): REQH leo-client-trace-id=bngkiq4dyfd0yv71hhlx
+11-11 09:25:16.416 I/PkHelper( 7137): REQH default-namespace-sw8=MQ==-Ym5na2lxNGR5ZmQweXY3MWhobHg=-MA==-0-X19PX1JfVF9f-UF9J-UF9F-SV9Q
+11-11 09:25:16.416 I/PkHelper( 7137): REQH User-Agent=Leo/null (HONORELZ-AN10; Android 14; Scale/3.00)
+11-11 09:25:16.416 I/PkHelper( 7137): REQH X-XYKS-REQ-TIMESTAMP=1794360316826
+11-11 09:25:16.416 I/PkHelper( 7137): REQH X-XYKS-REQ-NETWORK-ENV=wifi
+11-11 09:25:16.416 I/PkHelper( 7137): REQH x-shepherd-did=
+11-11 09:25:16.416 I/PkHelper( 7137): REQH x-shepherd-sessionid=0
+11-11 09:25:16.416 I/PkHelper( 7137): REQBODY len=676 b64=ZGV2aWNlPWluMm9BOGpWQWRrT3p2MTNWYSUyRjdKMVEwRG1PVWQ0bHlZSW9Pelo0QWJJN3docnVINncxSiUyQmo3JTJGc0dlS00lMkIzeElLWnVKU2k2dHpIdkF0a2k0VWJUeUd2d21BaXllSSUyRktrY2lTdGlwc0F6bnF4Y2NCNnl4SmE1RyUyQkJ2NUs5NVhkRHFTU1BnOTFBQWljaXFnM0ZXd3BmWU9Jb01vRnkxS0YxQUNKVjJWeDNXdyUzRCZkZXZpY2VJbmZvPSU3QiUyMmlkJTIyJTNBJTIyUElMaklKTzJGZGtMJTVDJTJGdkprMWpNYUZBZEYzTFlmczUydjJsdkdweEhxeGZOWjJpYUpqNCUyQklsOU15NVpmVTg3UjZnQzdwNHNvdGZLUnlLV3VuaEdBSmlOVmNQczF0cDZqVG5FRUZOZm5oZ3lHemlXbXRkQko2Mmlrbk5icDVRSzBhcGxPYyUyQlp6SGhQUVQ4WUtRS2x3VDlRNEZoUEdub21hNTJHSEgybHVyYWtVJTNEJTIyJTJDJTIyYnJhbmQlMjIlM0ElMjJIT05PUiUyMiUyQyUyMmRldmljZSUyMiUzQSUyMkhORUxaJTIyJTJDJTIybW9kZWwlMjIlM0ElMjJFTFotQU4xMCUyMiUyQyUyMnNkayUyMiUzQTM0JTJDJTIyaG9zdCUyMiUzQSUyMmNuLWJqLXR5LWF6Mi0wNjI3YzlkM2ExNzYzNzEwNDUzODg3LTdkNTRjODdkZGMtc3JrMjklMjIlMkMlMjJyb20lMjIl
+11-11 09:25:16.416 I/PkHelper( 7137): RESP 417 https://xyks.yuanfudao.com/leo-auth/android/user-devices?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=d48142689b247c3c5014a9c0fa6604d0
+11-11 09:25:16.416 I/PkHelper( 7137): RESPH server=openresty
+11-11 09:25:16.416 I/PkHelper( 7137): RESPH date=Wed, 11 Nov 2026 01:25:16 GMT
+11-11 09:25:16.416 I/PkHelper( 7137): RESPH content-type=application/json;charset=UTF-8
+11-11 09:25:16.416 I/PkHelper( 7137): RESPH x-yfd-trace-id=bngkiq4dyfd0yv71hhlx
+11-11 09:25:16.416 I/PkHelper( 7137): RESPH last-modified=Wed, 11 Nov 2026 01:25:16 GMT
+11-11 09:25:16.416 I/PkHelper( 7137): RESPH x-block-by=solar-encoder
+11-11 09:25:16.416 I/PkHelper( 7137): RESPH x-envoy-upstream-service-time=5
+11-11 09:25:16.416 I/PkHelper( 7137): RESPH x-yfd-service=leo-auth
+11-11 09:25:16.416 I/PkHelper( 7137): RESPH x-yfd-backend=gateway
+11-11 09:25:16.416 I/PkHelper( 7137): RESPH x-yfd-backend-ns=gw-vhost-online
+11-11 09:25:16.417 I/PkHelper( 7137): CPU_ABI=arm64-v8a CPU_ABI2=
+11-11 09:25:16.417 I/PkHelper( 7137): HW=qcom BOARD=ELZ DEVICE=HNELZ PRODUCT=ELZ-AN10
+11-11 09:25:16.417 I/PkHelper( 7137): BRAND=HONOR MODEL=ELZ-AN10 MFG=HONOR
+11-11 09:25:16.417 I/PkHelper( 7137): Settings.Secure android_id=2e3bc421f2fdc3a6
+11-11 09:25:16.417 I/PkHelper( 7137): i3 err java.lang.ClassNotFoundException: nr.i3
+11-11 09:25:16.417 I/PkHelper( 7137): ERROR 417 https://xyks.yuanfudao.com/leo-auth/android/user-devices?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=d48142689b247c3c5014a9c0fa6604d0 BODY={"timestamp":1794360316875,"status":417,"message":"No message available"}
+11-11 09:25:24.948 I/PkHelper( 7137): FLOW POST 200 https://ape-api.yuanfudao.com/verifier/android/sms?YFD_U=-1747345602049503663&_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=a3b25d88139a4b3b45daef60d8b101d8
+11-11 09:25:33.545 I/PkHelper( 7137): FLOW POST 417 https://xyks.yuanfudao.com/leo-auth/android/user-devices?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=d48142689b247c3c5014a9c0fa6604d0
+11-11 09:25:33.545 I/PkHelper( 7137): REQ POST https://xyks.yuanfudao.com/leo-auth/android/user-devices?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=d48142689b247c3c5014a9c0fa6604d0
+11-11 09:25:33.545 I/PkHelper( 7137): REQH leo-client-trace-id=2orvcoppkw870582nqbi
+11-11 09:25:33.545 I/PkHelper( 7137): REQH default-namespace-sw8=MQ==-Mm9ydmNvcHBrdzg3MDU4Mm5xYmk=-MA==-0-X19PX1JfVF9f-UF9J-UF9F-SV9Q
+11-11 09:25:33.545 I/PkHelper( 7137): REQH User-Agent=Leo/null (HONORELZ-AN10; Android 14; Scale/3.00)
+11-11 09:25:33.545 I/PkHelper( 7137): REQH X-XYKS-REQ-TIMESTAMP=1794360333970
+11-11 09:25:33.545 I/PkHelper( 7137): REQH X-XYKS-REQ-NETWORK-ENV=wifi
+11-11 09:25:33.545 I/PkHelper( 7137): REQH x-shepherd-did=
+11-11 09:25:33.545 I/PkHelper( 7137): REQH x-shepherd-sessionid=0
+11-11 09:25:33.545 I/PkHelper( 7137): REQBODY len=695 b64=ZGV2aWNlPXdKcnNJNDZBV1NqJTJGSjE1cDZlVUUxa0pFckpodHZ3WGZGSGhjZlJMR29RUUklMkY1NyUyQmdkV3RvaCUyQnM5c0hnQ0R4b3hkcCUyQmJEellUY3JOJTJGV3F6cmRKOTl4a3RoSFFiTlBodXV0V3ZMaEx3MFpXY2pHTyUyQlhWRVdvWCUyQjRlcCUyRlIzMldCeVdBbiUyQlh3bFBHdkk2aW9hVFBBbnBtcm1jZmFUSE1mU3FBTSUyRkpiNnBBdnclM0QmZGV2aWNlSW5mbz0lN0IlMjJpZCUyMiUzQSUyMnJyUVdGNXVTWFRkc0pWZFdCcGdXOWRVMGx6UjNxalRNbWVuTjVNVUZ6Q000ZWdjNm5ucm5TZzF5U2p5anFvM1VRQWVGU2NIJTVDJTJGb3dkUHloJTVDJTJGM0sxdnRoNDg2MmMyaUtQNkNEMVFZYVJmQWk3JTJCU3FlUkZLazRGaGRMc0J1Yk5idllKWVh0YldJN1FWYjRFaUw4N2NRUHUlMkJLJTJCZVNVcU42bkJZSDdLWU5iUUh0JTJCZyUzRCUyMiUyQyUyMmJyYW5kJTIyJTNBJTIySE9OT1IlMjIlMkMlMjJkZXZpY2UlMjIlM0ElMjJITkVMWiUyMiUyQyUyMm1vZGVsJTIyJTNBJTIyRUxaLUFOMTAlMjIlMkMlMjJzZGslMjIlM0EzNCUyQyUyMmhvc3QlMjIlM0ElMjJjbi1iai10eS1hejItMDYyN2M5ZDNhMTc2MzcxMDQ1Mzg4Ny03ZDU0Yzg3ZGRjLXNy
+11-11 09:25:33.545 I/PkHelper( 7137): RESP 417 https://xyks.yuanfudao.com/leo-auth/android/user-devices?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=d48142689b247c3c5014a9c0fa6604d0
+11-11 09:25:33.545 I/PkHelper( 7137): RESPH server=openresty
+11-11 09:25:33.545 I/PkHelper( 7137): RESPH date=Wed, 11 Nov 2026 01:25:34 GMT
+11-11 09:25:33.545 I/PkHelper( 7137): RESPH content-type=application/json;charset=UTF-8
+11-11 09:25:33.545 I/PkHelper( 7137): RESPH x-yfd-trace-id=2orvcoppkw870582nqbi
+11-11 09:25:33.545 I/PkHelper( 7137): RESPH last-modified=Wed, 11 Nov 2026 01:25:34 GMT
+11-11 09:25:33.545 I/PkHelper( 7137): RESPH x-block-by=solar-encoder
+11-11 09:25:33.545 I/PkHelper( 7137): RESPH x-envoy-upstream-service-time=5
+11-11 09:25:33.545 I/PkHelper( 7137): RESPH x-yfd-service=leo-auth
+11-11 09:25:33.545 I/PkHelper( 7137): RESPH x-yfd-backend=gateway
+11-11 09:25:33.545 I/PkHelper( 7137): RESPH x-yfd-backend-ns=gw-vhost-online
+11-11 09:25:33.545 I/PkHelper( 7137): CPU_ABI=arm64-v8a CPU_ABI2=
+11-11 09:25:33.545 I/PkHelper( 7137): HW=qcom BOARD=ELZ DEVICE=HNELZ PRODUCT=ELZ-AN10
+11-11 09:25:33.545 I/PkHelper( 7137): BRAND=HONOR MODEL=ELZ-AN10 MFG=HONOR
+11-11 09:25:33.545 I/PkHelper( 7137): Settings.Secure android_id=2e3bc421f2fdc3a6
+11-11 09:25:33.546 I/PkHelper( 7137): i3 err java.lang.ClassNotFoundException: nr.i3
+11-11 09:25:33.546 I/PkHelper( 7137): ERROR 417 https://xyks.yuanfudao.com/leo-auth/android/user-devices?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=d48142689b247c3c5014a9c0fa6604d0 BODY={"timestamp":1794360334003,"status":417,"message":"No message available"}
+11-11 09:25:33.602 I/PkHelper( 7137): FLOW POST 417 https://xyks.yuanfudao.com/leo-auth/android/user-devices?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=d48142689b247c3c5014a9c0fa6604d0
+11-11 09:25:33.602 I/PkHelper( 7137): REQ POST https://xyks.yuanfudao.com/leo-auth/android/user-devices?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=d48142689b247c3c5014a9c0fa6604d0
+11-11 09:25:33.602 I/PkHelper( 7137): REQH leo-client-trace-id=2orvcoppkw870582nqbi
+11-11 09:25:33.602 I/PkHelper( 7137): REQH default-namespace-sw8=MQ==-Mm9ydmNvcHBrdzg3MDU4Mm5xYmk=-MA==-0-X19PX1JfVF9f-UF9J-UF9F-SV9Q
+11-11 09:25:33.602 I/PkHelper( 7137): REQH User-Agent=Leo/null (HONORELZ-AN10; Android 14; Scale/3.00)
+11-11 09:25:33.602 I/PkHelper( 7137): REQH X-XYKS-REQ-TIMESTAMP=1794360334031
+11-11 09:25:33.602 I/PkHelper( 7137): REQH X-XYKS-REQ-NETWORK-ENV=wifi
+11-11 09:25:33.602 I/PkHelper( 7137): REQH x-shepherd-did=
+11-11 09:25:33.602 I/PkHelper( 7137): REQH x-shepherd-sessionid=0
+11-11 09:25:33.602 I/PkHelper( 7137): REQBODY len=695 b64=ZGV2aWNlPXdKcnNJNDZBV1NqJTJGSjE1cDZlVUUxa0pFckpodHZ3WGZGSGhjZlJMR29RUUklMkY1NyUyQmdkV3RvaCUyQnM5c0hnQ0R4b3hkcCUyQmJEellUY3JOJTJGV3F6cmRKOTl4a3RoSFFiTlBodXV0V3ZMaEx3MFpXY2pHTyUyQlhWRVdvWCUyQjRlcCUyRlIzMldCeVdBbiUyQlh3bFBHdkk2aW9hVFBBbnBtcm1jZmFUSE1mU3FBTSUyRkpiNnBBdnclM0QmZGV2aWNlSW5mbz0lN0IlMjJpZCUyMiUzQSUyMnJyUVdGNXVTWFRkc0pWZFdCcGdXOWRVMGx6UjNxalRNbWVuTjVNVUZ6Q000ZWdjNm5ucm5TZzF5U2p5anFvM1VRQWVGU2NIJTVDJTJGb3dkUHloJTVDJTJGM0sxdnRoNDg2MmMyaUtQNkNEMVFZYVJmQWk3JTJCU3FlUkZLazRGaGRMc0J1Yk5idllKWVh0YldJN1FWYjRFaUw4N2NRUHUlMkJLJTJCZVNVcU42bkJZSDdLWU5iUUh0JTJCZyUzRCUyMiUyQyUyMmJyYW5kJTIyJTNBJTIySE9OT1IlMjIlMkMlMjJkZXZpY2UlMjIlM0ElMjJITkVMWiUyMiUyQyUyMm1vZGVsJTIyJTNBJTIyRUxaLUFOMTAlMjIlMkMlMjJzZGslMjIlM0EzNCUyQyUyMmhvc3QlMjIlM0ElMjJjbi1iai10eS1hejItMDYyN2M5ZDNhMTc2MzcxMDQ1Mzg4Ny03ZDU0Yzg3ZGRjLXNy
+11-11 09:25:33.602 I/PkHelper( 7137): RESP 417 https://xyks.yuanfudao.com/leo-auth/android/user-devices?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=d48142689b247c3c5014a9c0fa6604d0
+11-11 09:25:33.602 I/PkHelper( 7137): RESPH server=openresty
+11-11 09:25:33.602 I/PkHelper( 7137): RESPH date=Wed, 11 Nov 2026 01:25:34 GMT
+11-11 09:25:33.602 I/PkHelper( 7137): RESPH content-type=application/json;charset=UTF-8
+11-11 09:25:33.602 I/PkHelper( 7137): RESPH x-yfd-trace-id=2orvcoppkw870582nqbi
+11-11 09:25:33.602 I/PkHelper( 7137): RESPH last-modified=Wed, 11 Nov 2026 01:25:34 GMT
+11-11 09:25:33.602 I/PkHelper( 7137): RESPH x-block-by=solar-encoder
+11-11 09:25:33.602 I/PkHelper( 7137): RESPH x-envoy-upstream-service-time=6
+11-11 09:25:33.602 I/PkHelper( 7137): RESPH x-yfd-service=leo-auth
+11-11 09:25:33.602 I/PkHelper( 7137): RESPH x-yfd-backend=gateway
+11-11 09:25:33.602 I/PkHelper( 7137): RESPH x-yfd-backend-ns=gw-vhost-online
+11-11 09:25:33.602 I/PkHelper( 7137): CPU_ABI=arm64-v8a CPU_ABI2=
+11-11 09:25:33.602 I/PkHelper( 7137): HW=qcom BOARD=ELZ DEVICE=HNELZ PRODUCT=ELZ-AN10
+11-11 09:25:33.602 I/PkHelper( 7137): BRAND=HONOR MODEL=ELZ-AN10 MFG=HONOR
+11-11 09:25:33.602 I/PkHelper( 7137): Settings.Secure android_id=2e3bc421f2fdc3a6
+11-11 09:25:33.602 I/PkHelper( 7137): i3 err java.lang.ClassNotFoundException: nr.i3
+11-11 09:25:33.603 I/PkHelper( 7137): ERROR 417 https://xyks.yuanfudao.com/leo-auth/android/user-devices?_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=d48142689b247c3c5014a9c0fa6604d0 BODY={"timestamp":1794360334063,"status":417,"message":"No message available"}
+11-11 09:25:33.671 I/PkHelper( 7137): FLOW POST 401 https://xyks.yuanfudao.com/leo-gateway/android/auth/sms?YFD_U=-1747345602049503663&_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=a848eee8ce1f0f6c6f685d482b052000
+11-11 09:25:33.671 I/PkHelper( 7137): REQ POST https://xyks.yuanfudao.com/leo-gateway/android/auth/sms?YFD_U=-1747345602049503663&_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=a848eee8ce1f0f6c6f685d482b052000
+11-11 09:25:33.671 I/PkHelper( 7137): REQH leo-client-trace-id=2wijmftuh0tu5pnijecy
+11-11 09:25:33.671 I/PkHelper( 7137): REQH default-namespace-sw8=MQ==-Mndpam1mdHVoMHR1NXBuaWplY3k=-MA==-0-X19PX1JfVF9f-UF9J-UF9F-SV9Q
+11-11 09:25:33.671 I/PkHelper( 7137): REQH User-Agent=Leo/null (HONORELZ-AN10; Android 14; Scale/3.00)
+11-11 09:25:33.671 I/PkHelper( 7137): REQH X-XYKS-REQ-TIMESTAMP=1794360334095
+11-11 09:25:33.671 I/PkHelper( 7137): REQH X-XYKS-REQ-NETWORK-ENV=wifi
+11-11 09:25:33.671 I/PkHelper( 7137): REQH x-shepherd-did=
+11-11 09:25:33.671 I/PkHelper( 7137): REQH x-shepherd-sessionid=0
+11-11 09:25:33.671 I/PkHelper( 7137): REQBODY len=398 b64=cGhvbmU9VmE3U0ZqQ0dwaUFRbUZRQzdCTDdrRGVFT2NTem44akhoa3BZeHlrRVJiQkhXWEJ0MVRZVWhIZGJzNWhsN3h2M3JQWEljaEJtbHo3MUZqamFBeWNFSERQWDRTY1d5TlBXd0I2M0xzemhmSHIxaFhYbUglMkY4NVBZTmE2b1FQYmklMkZ4VCUyQlVnbGdlVm56TXQ4U1FvWTdBRlBKMHo5bVNPMFp2ZEpWeG9PTjROQXhnJTNEJnZlcmlmaWNhdGlvbj1WMWxIcTNtdHNmblo3OFZtVUpvdk45U1dTYlVHQ09GUFVMQ1hlY2t1WUVFMzg0MiUyQnFuT21TQ3ZUbWtlZlVlNEk2TTl6enJtOTJhdjJrWWFFMDk1N0g1bFlEM1c0eGNmdjJmUksyQ0NIOFhLUDBBN1NuaEEzdFJ3VjRZNGd4WGpRektxY29FN3BkSWdrWW9rV0xEdlklMkZjbzB4ajRUNSUyRmtJc3JTZ29oU0xkSXMlM0QmYXV0b1JlZ2lzdGVyPXRydWU=
+11-11 09:25:33.671 I/PkHelper( 7137): RESP 401 https://xyks.yuanfudao.com/leo-gateway/android/auth/sms?YFD_U=-1747345602049503663&_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=a848eee8ce1f0f6c6f685d482b052000
+11-11 09:25:33.671 I/PkHelper( 7137): RESPH server=openresty
+11-11 09:25:33.671 I/PkHelper( 7137): RESPH date=Wed, 11 Nov 2026 01:25:34 GMT
+11-11 09:25:33.671 I/PkHelper( 7137): RESPH content-type=application/json;charset=UTF-8
+11-11 09:25:33.671 I/PkHelper( 7137): RESPH set-cookie=ks_sess=;Max-Age=0;path=/
+11-11 09:25:33.671 I/PkHelper( 7137): RESPH set-cookie=ks_persistent=;Max-Age=0;path=/
+11-11 09:25:33.671 I/PkHelper( 7137): RESPH set-cookie=ks_deviceid=;Max-Age=0;path=/
+11-11 09:25:33.671 I/PkHelper( 7137): RESPH x-block-by=leo-auth
+11-11 09:25:33.671 I/PkHelper( 7137): RESPH x-yfd-trace-id=2wijmftuh0tu5pnijecy
+11-11 09:25:33.671 I/PkHelper( 7137): RESPH x-envoy-upstream-service-time=6
+11-11 09:25:33.671 I/PkHelper( 7137): RESPH x-yfd-service=leo-gateway
+11-11 09:25:33.671 I/PkHelper( 7137): RESPH x-yfd-backend=gateway
+11-11 09:25:33.671 I/PkHelper( 7137): RESPH x-yfd-backend-ns=gw-vhost-online
+11-11 09:25:33.671 I/PkHelper( 7137): CPU_ABI=arm64-v8a CPU_ABI2=
+11-11 09:25:33.672 I/PkHelper( 7137): HW=qcom BOARD=ELZ DEVICE=HNELZ PRODUCT=ELZ-AN10
+11-11 09:25:33.672 I/PkHelper( 7137): BRAND=HONOR MODEL=ELZ-AN10 MFG=HONOR
+11-11 09:25:33.672 I/PkHelper( 7137): Settings.Secure android_id=2e3bc421f2fdc3a6
+11-11 09:25:33.672 I/PkHelper( 7137): i3 err java.lang.ClassNotFoundException: nr.i3
+11-11 09:25:33.672 I/PkHelper( 7137): ERROR 401 https://xyks.yuanfudao.com/leo-gateway/android/auth/sms?YFD_U=-1747345602049503663&_productId=611&platform=android34&version&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=a848eee8ce1f0f6c6f685d482b052000 BODY={"timestamp":1794360334127,"status":401,"message":"unauthorized"}

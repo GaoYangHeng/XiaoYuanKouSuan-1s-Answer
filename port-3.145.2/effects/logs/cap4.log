@@ -1,0 +1,234 @@
+PKCAP:2026-11-12 10:55:44.899 | REQ GET https://xyks.yuanfudao.com/leo-reward/android/points/available-rewards-misc?xiaoxueId=0&_productId=611&platform=android34&version=3.145.2&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=27257e622ad4d14cfa8a84eb3c7e8b87 -> 200
+PKCAP:2026-11-12 10:55:44.900 | REQH leo-client-trace-id: ltok4z8v7j05wpdpdtgz
+PKCAP:2026-11-12 10:55:44.900 | REQH default-namespace-sw8: MQ==-bHRvazR6OHY3ajA1d3BkcGR0Z3o=-MA==-0-X19PX1JfVF9f-UF9J-UF9F-SV9Q
+PKCAP:2026-11-12 10:55:44.900 | REQH User-Agent: Leo/3.145.2 (HONORELZ-AN10; Android 14; Scale/3.00)
+PKCAP:2026-11-12 10:55:44.900 | REQH x-shepherd-did: DUcQeOjU71a2CBsqifH5VYmGHNyI2E4i8tg2
+PKCAP:2026-11-12 10:55:44.900 | REQH x-shepherd-sessionid: 618a9208-f247-4155-9a72-3bc057bbddf6
+PKCAP:2026-11-12 10:55:44.900 | REQH Cookie: ks_deviceid=359374231; ks_sess=iCPVZDoKEo9+JpJPVuknhV9D0amaYlbRTN4WojmqWoe830mbAvvZLLVkiOt64+vT; ks_persistent=OULPWPUA1g14bXutSw1tCWzMQqhr9tBaZ7DI0PyGcrW27MJz+S71JaLcJm30I6qeLOYeVk5Nt2iiF5Os5MjlCqbZ//vIsm4XgJ55SKIs5KQ=; persistent=jqmHJCnQ2Erh9HiWEA9QDizWmDEiGxMEkbLGy2nQasm2m0jK1h6esphv1OhasVD6ILHbVrj8AJa/AfCMWdNeCigYRIDyd7HKiTqptEAAHiI=; sid=4533489332513376056; ks_r=mSK08EuNXQ+n16TBjjz+y0o1w4oP...
+PKCAP:2026-11-12 10:55:44.900 | RESPH server: openresty
+PKCAP:2026-11-12 10:55:44.900 | RESPH date: Thu, 12 Nov 2026 02:55:45 GMT
+PKCAP:2026-11-12 10:55:44.900 | RESPH content-type: application/json;charset=UTF-8
+PKCAP:2026-11-12 10:55:44.900 | RESPH vary: Accept-Encoding
+PKCAP:2026-11-12 10:55:44.900 | RESPH x-yfd-trace-id: ltok4z8v7j05wpdpdtgz
+PKCAP:2026-11-12 10:55:44.900 | RESPH x-leo-srv-trace-id: ltok4z8v7j05wpdpdtgz
+PKCAP:2026-11-12 10:55:44.900 | RESPH x-leo-srv-host: leo-reward-65c9779c84-q6xdp
+PKCAP:2026-11-12 10:55:44.901 | RESPH x-leo-srv-ip: 10.64.177.67
+PKCAP:2026-11-12 10:55:44.901 | RESPH x-leo-srv-resp-id: 1794452145477
+PKCAP:2026-11-12 10:55:44.901 | RESPH x-xyks-rec-timestamp: 1794452145477
+PKCAP:2026-11-12 10:55:44.901 | RESPH x-xyks-res-timestamp: 1794452145481
+PKCAP:2026-11-12 10:55:44.901 | RESPH x-xyks-req-timestamp: 0
+PKCAP:2026-11-12 10:55:44.901 | RESPH x-envoy-upstream-service-time: 8
+PKCAP:2026-11-12 10:55:44.901 | RESPH x-yfd-service: leo-reward
+PKCAP:2026-11-12 10:55:44.901 | RESPH x-yfd-backend: gateway
+PKCAP:2026-11-12 10:55:44.901 | RESPH x-yfd-backend-ns: gw-vhost-online
+PKCAP:2026-11-12 10:55:44.901 | RESPH strict-transport-security: max-age=63072000; includeSubdomains; preload
+PKCAP:2026-11-12 10:55:44.901 | RESPH x-frame-options: DENY
+PKCAP:2026-11-12 10:55:44.901 | RESPH x-content-type-options: nosniff
+PKCAP:2026-11-12 10:55:44.939 | REQ GET https://xyks.yuanfudao.com/leo-exam/android/photograph/paper/experience?_productId=611&platform=android34&version=3.145.2&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=0f804343318dee49fbf5e691b712b344 -> 200
+PKCAP:2026-11-12 10:55:44.939 | REQH leo-client-trace-id: fho4gz7uvb0j4gh8sses
+PKCAP:2026-11-12 10:55:44.940 | REQH default-namespace-sw8: MQ==-ZmhvNGd6N3V2YjBqNGdoOHNzZXM=-MA==-0-X19PX1JfVF9f-UF9J-UF9F-SV9Q
+PKCAP:2026-11-12 10:55:44.940 | REQH User-Agent: Leo/3.145.2 (HONORELZ-AN10; Android 14; Scale/3.00)
+PKCAP:2026-11-12 10:55:44.940 | REQH x-shepherd-did: DUcQeOjU71a2CBsqifH5VYmGHNyI2E4i8tg2
+PKCAP:2026-11-12 10:55:44.940 | REQH x-shepherd-sessionid: 618a9208-f247-4155-9a72-3bc057bbddf6
+PKCAP:2026-11-12 10:55:44.940 | REQH Cookie: ks_deviceid=359374231; ks_sess=iCPVZDoKEo9+JpJPVuknhV9D0amaYlbRTN4WojmqWoe830mbAvvZLLVkiOt64+vT; ks_persistent=OULPWPUA1g14bXutSw1tCWzMQqhr9tBaZ7DI0PyGcrW27MJz+S71JaLcJm30I6qeLOYeVk5Nt2iiF5Os5MjlCqbZ//vIsm4XgJ55SKIs5KQ=; persistent=jqmHJCnQ2Erh9HiWEA9QDizWmDEiGxMEkbLGy2nQasm2m0jK1h6esphv1OhasVD6ILHbVrj8AJa/AfCMWdNeCigYRIDyd7HKiTqptEAAHiI=; sid=4533489332513376056; ks_r=mSK08EuNXQ+n16TBjjz+y0o1w4oP...
+PKCAP:2026-11-12 10:55:44.940 | RESPH server: openresty
+PKCAP:2026-11-12 10:55:44.941 | RESPH date: Thu, 12 Nov 2026 02:55:45 GMT
+PKCAP:2026-11-12 10:55:44.941 | RESPH content-type: application/json;charset=UTF-8
+PKCAP:2026-11-12 10:55:44.941 | RESPH vary: Accept-Encoding
+PKCAP:2026-11-12 10:55:44.941 | RESPH x-yfd-trace-id: fho4gz7uvb0j4gh8sses
+PKCAP:2026-11-12 10:55:44.941 | RESPH x-envoy-upstream-service-time: 7
+PKCAP:2026-11-12 10:55:44.941 | RESPH x-yfd-service: leo-exam
+PKCAP:2026-11-12 10:55:44.941 | RESPH x-yfd-backend: gateway
+PKCAP:2026-11-12 10:55:44.941 | RESPH x-yfd-backend-ns: gw-vhost-online
+PKCAP:2026-11-12 10:55:44.941 | RESPH strict-transport-security: max-age=63072000; includeSubdomains; preload
+PKCAP:2026-11-12 10:55:44.941 | RESPH x-frame-options: DENY
+PKCAP:2026-11-12 10:55:44.941 | RESPH x-content-type-options: nosniff
+PKCAP:2026-11-12 10:55:45.017 | REQ GET https://xyks.yuanfudao.com/leo-reward/android/task/hp?xiaoxueId=0&_productId=611&platform=android34&version=3.145.2&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=66de40d7645a794f743680efee729aa7 -> 200
+PKCAP:2026-11-12 10:55:45.018 | REQH leo-client-trace-id: 3jtxxufghsq8u2npwhpj
+PKCAP:2026-11-12 10:55:45.018 | REQH default-namespace-sw8: MQ==-M2p0eHh1Zmdoc3E4dTJucHdocGo=-MA==-0-X19PX1JfVF9f-UF9J-UF9F-SV9Q
+PKCAP:2026-11-12 10:55:45.018 | REQH User-Agent: Leo/3.145.2 (HONORELZ-AN10; Android 14; Scale/3.00)
+PKCAP:2026-11-12 10:55:45.018 | REQH x-shepherd-did: DUcQeOjU71a2CBsqifH5VYmGHNyI2E4i8tg2
+PKCAP:2026-11-12 10:55:45.018 | REQH x-shepherd-sessionid: 618a9208-f247-4155-9a72-3bc057bbddf6
+PKCAP:2026-11-12 10:55:45.018 | REQH Cookie: ks_deviceid=359374231; ks_sess=iCPVZDoKEo9+JpJPVuknhV9D0amaYlbRTN4WojmqWoe830mbAvvZLLVkiOt64+vT; ks_persistent=OULPWPUA1g14bXutSw1tCWzMQqhr9tBaZ7DI0PyGcrW27MJz+S71JaLcJm30I6qeLOYeVk5Nt2iiF5Os5MjlCqbZ//vIsm4XgJ55SKIs5KQ=; persistent=jqmHJCnQ2Erh9HiWEA9QDizWmDEiGxMEkbLGy2nQasm2m0jK1h6esphv1OhasVD6ILHbVrj8AJa/AfCMWdNeCigYRIDyd7HKiTqptEAAHiI=; sid=4533489332513376056; ks_r=mSK08EuNXQ+n16TBjjz+y0o1w4oP...
+PKCAP:2026-11-12 10:55:45.018 | RESPH server: openresty
+PKCAP:2026-11-12 10:55:45.018 | RESPH date: Thu, 12 Nov 2026 02:55:45 GMT
+PKCAP:2026-11-12 10:55:45.018 | RESPH content-type: application/json;charset=UTF-8
+PKCAP:2026-11-12 10:55:45.018 | RESPH vary: Accept-Encoding
+PKCAP:2026-11-12 10:55:45.018 | RESPH x-yfd-trace-id: 3jtxxufghsq8u2npwhpj
+PKCAP:2026-11-12 10:55:45.018 | RESPH x-leo-srv-trace-id: 3jtxxufghsq8u2npwhpj
+PKCAP:2026-11-12 10:55:45.018 | RESPH x-leo-srv-host: leo-reward-65c9779c84-q6xdp
+PKCAP:2026-11-12 10:55:45.018 | RESPH x-leo-srv-ip: 10.64.177.67
+PKCAP:2026-11-12 10:55:45.018 | RESPH x-leo-srv-resp-id: 1794452145593
+PKCAP:2026-11-12 10:55:45.018 | RESPH rest-api-wrapper-status: true
+PKCAP:2026-11-12 10:55:45.019 | RESPH x-xyks-rec-timestamp: 1794452145593
+PKCAP:2026-11-12 10:55:45.019 | RESPH x-xyks-res-timestamp: 1794452145605
+PKCAP:2026-11-12 10:55:45.019 | RESPH x-xyks-req-timestamp: 0
+PKCAP:2026-11-12 10:55:45.019 | RESPH x-envoy-upstream-service-time: 14
+PKCAP:2026-11-12 10:55:45.019 | RESPH x-yfd-service: leo-reward
+PKCAP:2026-11-12 10:55:45.019 | RESPH x-yfd-backend: gateway
+PKCAP:2026-11-12 10:55:45.019 | RESPH x-yfd-backend-ns: gw-vhost-online
+PKCAP:2026-11-12 10:55:45.019 | RESPH strict-transport-security: max-age=63072000; includeSubdomains; preload
+PKCAP:2026-11-12 10:55:45.019 | RESPH x-frame-options: DENY
+PKCAP:2026-11-12 10:55:45.019 | RESPH x-content-type-options: nosniff
+PKCAP:2026-11-12 10:55:45.107 | REQ GET https://xyks.yuanfudao.com/leo-star/android/exercise/homepage?_productId=611&platform=android34&version=3.145.2&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=bdb7092f544443ae2176a2252a868a1d -> 200
+PKCAP:2026-11-12 10:55:45.108 | REQH leo-client-trace-id: asba30a4r6wwbftub4fj
+PKCAP:2026-11-12 10:55:45.108 | REQH default-namespace-sw8: MQ==-YXNiYTMwYTRyNnd3YmZ0dWI0Zmo=-MA==-0-X19PX1JfVF9f-UF9J-UF9F-SV9Q
+PKCAP:2026-11-12 10:55:45.108 | REQH User-Agent: Leo/3.145.2 (HONORELZ-AN10; Android 14; Scale/3.00)
+PKCAP:2026-11-12 10:55:45.108 | REQH x-shepherd-did: DUcQeOjU71a2CBsqifH5VYmGHNyI2E4i8tg2
+PKCAP:2026-11-12 10:55:45.108 | REQH x-shepherd-sessionid: 618a9208-f247-4155-9a72-3bc057bbddf6
+PKCAP:2026-11-12 10:55:45.108 | REQH Cookie: ks_deviceid=359374231; ks_sess=iCPVZDoKEo9+JpJPVuknhV9D0amaYlbRTN4WojmqWoe830mbAvvZLLVkiOt64+vT; ks_persistent=OULPWPUA1g14bXutSw1tCWzMQqhr9tBaZ7DI0PyGcrW27MJz+S71JaLcJm30I6qeLOYeVk5Nt2iiF5Os5MjlCqbZ//vIsm4XgJ55SKIs5KQ=; persistent=jqmHJCnQ2Erh9HiWEA9QDizWmDEiGxMEkbLGy2nQasm2m0jK1h6esphv1OhasVD6ILHbVrj8AJa/AfCMWdNeCigYRIDyd7HKiTqptEAAHiI=; sid=4533489332513376056; ks_r=mSK08EuNXQ+n16TBjjz+y0o1w4oP...
+PKCAP:2026-11-12 10:55:45.108 | RESPH server: openresty
+PKCAP:2026-11-12 10:55:45.108 | RESPH date: Thu, 12 Nov 2026 02:55:45 GMT
+PKCAP:2026-11-12 10:55:45.108 | RESPH content-type: application/json;charset=UTF-8
+PKCAP:2026-11-12 10:55:45.108 | RESPH vary: Accept-Encoding
+PKCAP:2026-11-12 10:55:45.108 | RESPH x-yfd-trace-id: asba30a4r6wwbftub4fj
+PKCAP:2026-11-12 10:55:45.108 | RESPH x-leo-srv-trace-id: asba30a4r6wwbftub4fj
+PKCAP:2026-11-12 10:55:45.108 | RESPH x-leo-srv-host: leo-star-7678fffd66-zjrz5
+PKCAP:2026-11-12 10:55:45.108 | RESPH x-leo-srv-ip: 10.67.29.224
+PKCAP:2026-11-12 10:55:45.108 | RESPH x-leo-srv-resp-id: 1794452145667
+PKCAP:2026-11-12 10:55:45.108 | RESPH rest-api-wrapper-status: true
+PKCAP:2026-11-12 10:55:45.108 | RESPH x-xyks-rec-timestamp: 1794452145667
+PKCAP:2026-11-12 10:55:45.108 | RESPH x-xyks-res-timestamp: 1794452145674
+PKCAP:2026-11-12 10:55:45.108 | RESPH x-xyks-req-timestamp: 0
+PKCAP:2026-11-12 10:55:45.108 | RESPH x-envoy-upstream-service-time: 10
+PKCAP:2026-11-12 10:55:45.108 | RESPH x-yfd-service: leo-star
+PKCAP:2026-11-12 10:55:45.108 | RESPH x-yfd-backend: gateway
+PKCAP:2026-11-12 10:55:45.108 | RESPH x-yfd-backend-ns: gw-vhost-online
+PKCAP:2026-11-12 10:55:45.108 | RESPH strict-transport-security: max-age=63072000; includeSubdomains; preload
+PKCAP:2026-11-12 10:55:45.109 | RESPH x-frame-options: DENY
+PKCAP:2026-11-12 10:55:45.109 | RESPH x-content-type-options: nosniff
+PKCAP:2026-11-12 10:55:46.417 | REQ GET https://xyks.yuanfudao.com/leo-msg/android/notifications?cursorTime=0&limit=10&_productId=611&platform=android34&version=3.145.2&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=37fd340e5c7f1cdeeeec68bb4f9df571 -> 200
+PKCAP:2026-11-12 10:55:46.417 | REQH leo-client-trace-id: 9iuzy09hc30l3fybn4c8
+PKCAP:2026-11-12 10:55:46.417 | REQH default-namespace-sw8: MQ==-OWl1enkwOWhjMzBsM2Z5Ym40Yzg=-MA==-0-X19PX1JfVF9f-UF9J-UF9F-SV9Q
+PKCAP:2026-11-12 10:55:46.417 | REQH User-Agent: Leo/3.145.2 (HONORELZ-AN10; Android 14; Scale/3.00)
+PKCAP:2026-11-12 10:55:46.418 | REQH x-shepherd-did: DUcQeOjU71a2CBsqifH5VYmGHNyI2E4i8tg2
+PKCAP:2026-11-12 10:55:46.418 | REQH x-shepherd-sessionid: 618a9208-f247-4155-9a72-3bc057bbddf6
+PKCAP:2026-11-12 10:55:46.418 | REQH Cookie: ks_deviceid=359374231; ks_sess=iCPVZDoKEo9+JpJPVuknhV9D0amaYlbRTN4WojmqWoe830mbAvvZLLVkiOt64+vT; ks_persistent=OULPWPUA1g14bXutSw1tCWzMQqhr9tBaZ7DI0PyGcrW27MJz+S71JaLcJm30I6qeLOYeVk5Nt2iiF5Os5MjlCqbZ//vIsm4XgJ55SKIs5KQ=; persistent=jqmHJCnQ2Erh9HiWEA9QDizWmDEiGxMEkbLGy2nQasm2m0jK1h6esphv1OhasVD6ILHbVrj8AJa/AfCMWdNeCigYRIDyd7HKiTqptEAAHiI=; sid=4533489332513376056; ks_r=mSK08EuNXQ+n16TBjjz+y0o1w4oP...
+PKCAP:2026-11-12 10:55:46.418 | RESPH server: openresty
+PKCAP:2026-11-12 10:55:46.418 | RESPH date: Thu, 12 Nov 2026 02:55:47 GMT
+PKCAP:2026-11-12 10:55:46.419 | RESPH content-type: application/json;charset=UTF-8
+PKCAP:2026-11-12 10:55:46.419 | RESPH vary: Accept-Encoding
+PKCAP:2026-11-12 10:55:46.419 | RESPH x-yfd-trace-id: 9iuzy09hc30l3fybn4c8
+PKCAP:2026-11-12 10:55:46.419 | RESPH x-leo-srv-trace-id: 9iuzy09hc30l3fybn4c8
+PKCAP:2026-11-12 10:55:46.419 | RESPH x-leo-srv-host: leo-msg--green-5cfb7bf96b-8tvt6
+PKCAP:2026-11-12 10:55:46.419 | RESPH x-leo-srv-ip: 10.67.74.254
+PKCAP:2026-11-12 10:55:46.419 | RESPH x-leo-srv-resp-id: 1794452146964
+PKCAP:2026-11-12 10:55:46.419 | RESPH x-xyks-rec-timestamp: 1794452146964
+PKCAP:2026-11-12 10:55:46.419 | RESPH x-xyks-res-timestamp: 1794452146979
+PKCAP:2026-11-12 10:55:46.419 | RESPH x-xyks-req-timestamp: 0
+PKCAP:2026-11-12 10:55:46.419 | RESPH x-envoy-upstream-service-time: 19
+PKCAP:2026-11-12 10:55:46.419 | RESPH x-yfd-service: leo-msg
+PKCAP:2026-11-12 10:55:46.420 | RESPH x-yfd-backend: gateway
+PKCAP:2026-11-12 10:55:46.420 | RESPH x-yfd-backend-ns: gw-vhost-online
+PKCAP:2026-11-12 10:55:46.420 | RESPH strict-transport-security: max-age=63072000; includeSubdomains; preload
+PKCAP:2026-11-12 10:55:46.420 | RESPH x-frame-options: DENY
+PKCAP:2026-11-12 10:55:46.420 | RESPH x-content-type-options: nosniff
+PKCAP:2026-11-12 10:55:46.968 | JS ZERO-WAIT installed
+PKCAP:2026-11-12 10:55:46.968 | JS EARLY ready-go compress installed
+PKCAP:2026-11-12 10:55:46.977 | JS REQCAP ok
+PKCAP:2026-11-12 10:55:46.979 | JS REQCOOKIE ERR SecurityError: Failed to read the 'cookie' property from 'Document': Access is denied for this document.
+PKCAP:2026-11-12 10:55:46.980 | JS REQLS ERR SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.
+PKCAP:2026-11-12 10:55:46.980 | JS REQSS ERR SecurityError: Failed to read the 'sessionStorage' property from 'Window': Access is denied for this document.
+PKCAP:2026-11-12 10:55:47.325 | JS REQCAP ok
+PKCAP:2026-11-12 10:55:47.333 | JS REQCOOKIE ks_deviceid=359374231; ks_sess=iCPVZDoKEo9+JpJPVuknhV9D0amaYlbRTN4WojmqWoe830mbAvvZLLVkiOt64+vT; ks_persistent=OULPWPUA1g14bXutSw1tCWzMQqhr9tBaZ7DI0PyGcrW27MJz+S71JaLcJm30I6qeLOYeVk5Nt2iiF5Os5MjlCqbZ//vIsm4XgJ55SKIs5KQ=; persistent=jqmHJCnQ2Erh9HiWEA9QDizWmDEiGxMEkbLGy2nQasm2m0jK1h6esphv1OhasVD6ILHbVrj8AJa/AfCMWdNeCigYRIDyd7HKiTqptEAAHiI=; sid=4533489332513376056; ks_r=mSK08EuNXQ+n16TBjjz+y0o1w4oP3ErRON4QGTVW8OPmdSFq6uHFYgwD8EadpQ+O; ks_u=GK+W+hw77XgNXLjMUBjug4vNV41kLgpDPngnrEv7/E0=; sess=XMVpEQ6jti6yhGQ8FnVOq8gEBcSmbsMBTxDzu+e17klM9IcY2v6zCwXu7nASEIzlAwgevPxvImPlBJp1v3/pzmIvjRYjeHO8cd2aI6DEr3U=; userid=623751490; g_sess=XMVpEQ6jti6yhGQ8FnVOq8gEBcSmbsMBTxDzu+e17klM9IcY2v6zCwXu7nASEIzlAwgevPxvImPlBJp1v3/pzprQjGmrLU8kJRvqa9jIJyZ3mV5YAWOZ4eb97Xiv/GzU; __sub_user_infos__=/24T7Ovgtuud9LSYuz4IE1uTcdvzLtE17v60HQnYcDx5Km+F7wXBE5jsa6KWpnEDgzg4yqZ3uPiPn7kH1Kh28w==; g_loc=vPeteFfrRL2jJ0VNIL3TWQ==; YFD_U=-1747345602049503663
+PKCAP:2026-11-12 10:55:47.334 | JS REQLS |__local_oral-pk-grade=MTM=|__local_oral-pk-card13=NzI=|item-guide-leo-props-pk-nenglianghudun=true|__local_multi-pk-battle-player-resources:885171652571377685=eyJ2ZXJzaW9uIjoxLCJiYXR0bGVJZCI6Ijg4NTE3MTY1MjU3MTM3NzY4NSIsInJvb21JZCI6InJnanRvbSIsInJvb21WZXJzaW9uIjoxMCwicGxheWVyUmVzb3VyY2VNYXAiOnsiMSI6eyJzZWF0IjoxLCJ1c2VySWQiOiI2MjM3NTE0OTAiLCJzb2NpYWwiOjEsInVzZXJOYW1lIjoi54ix5Zug5pav5Z2mIiwiYXZhdGFyVXJsIjoiaHR0cHM6Ly9sZW8tb25saW5lLmZiY29udGVudC5jbi9sZW8tZ2FsbGVyeS8xYTA5M2Y3MGE3OTM4NjEuanBnIiwibGV2ZWwiOjIsInBldFBlbmRhbnRJZCI6MCwicm9sZVZpZGVvVXJsIjoiaHR0cHM6Ly9sZW8tb25saW5lLmZiY29udGVudC5jbi9sZW8tY21zL3N0YXRpYy1yZXNvdXJjZXMvMTUzMjcwNzAxOTM4MDA4NDczNi5tcDQiLCJyb2xlSW1hZ2VVcmwiOiJodHRwczovL2xlby5mYmNvbnRlbnQuY24vYmg1L2xlby13ZWItb3JhbC1way9hc3NldHMvZGVmYXVsdC1wbGF5ZXIuQ3VSazZUZnQucG5nIiwicm9sZVBvc3RlclVybCI6Imh0dHBzOi8vbGVvLmZiY29udGVudC5jbi9iaDUvbGVvLXdlYi1vcmFsLXBrL2Fzc2V0cy9kZWZhdWx0LXBsYXllci5DdVJrNlRmdC5wbmciLCJyb2xlVmlkZW9TcGxpdE9yZGVyIjoiYWxwaGEtY29sb3IiLCJpc1NlbGYiOnRydWV9LCIyIjp7InNlYXQiOjIsInVzZXJJZCI6IjY3OTUwNDY2NCIsInNvY2lhbCI6MSwidXNlck5hbWUiOiLmgKHmgKHlnKgiLCJhdmF0YXJVcmwiOiJodHRwczovL2xlby1vbmxpbmUuZmJjb250ZW50LmNuL2xlby1nYWxsZXJ5LzFhMTQ3ZGI0M2UyOTVkZS5qcGciLCJsZXZlbCI6NCwicGV0UGVuZGFudElkIjo5NTI4LCJyb2xlVmlkZW9VcmwiOiJodHRwczovL2xlby1vbmxpbmUuZmJjb250ZW50LmNuL2xlby1jbXMvc3RhdGljLXJlc291cmNlcy8xNTMyNzcxMDEyMjI0MzM5OTY4Lm1wNCIsInJvbGVJbWFnZVVybCI6Imh0dHBzOi8vbGVvLmZiY29udGVudC5jbi9iaDUvbGVvLXdlYi1vcmFsLXBrL2Fzc2V0cy9kZWZhdWx0LXBsYXllci5DdVJrNlRmdC5wbmciLCJyb2xlUG9zdGVyVXJsIjoiaHR0cHM6Ly9sZW8uZmJjb250ZW50LmNuL2JoNS9sZW8td2ViLW9yYWwtcGsvYXNzZXRzL2RlZmF1bHQtcGxheWVyLkN1Ums2VGZ0LnBuZyIsInJvbGVWaWRlb1NwbGl0T3JkZXIiOiJhbHBoYS1jb2xvciIsImlzU2VsZiI6ZmFsc2V9LCIzIjp7InNlYXQiOjMsInVzZXJJZCI6IjE0MjY4Njc2NiIsInNvY2lhbCI6MSwidXNlck5hbWUiOiLns5bns5YiLCJhdmF0YXJVcmwiOiJodHRwczovL2xlby1vbmxpbmUuZmJjb250ZW50LmNuL2xlby1nYWxsZXJ5LzE5MjdiNzIzMWZlZTUyNS5qcGciLCJsZXZlbCI6NCwicGV0UGVuZGFudElkIjo5NTI4LCJyb2xlVmlkZW9VcmwiOiJodHRwczovL2xlby1vbmxpbmUuZmJjb250ZW50LmNuL2xlby1jbXMvc3RhdGljLXJlc291cmNlcy8xNTMyNzcxMDEyMjI0MzM5OTY4Lm1wNCIsInJvbGVJbWFnZVVybCI6Imh0dHBzOi8vbGVvLmZiY29udGVudC5jbi9iaDUvbGVvLXdlYi1vcmFsLXBrL2Fzc2V0cy9kZWZhdWx0LXBsYXllci5DdVJrNlRmdC5wbmciLCJyb2xlUG9zdGVyVXJsIjoiaHR0cHM6Ly9sZW8uZmJjb250ZW50LmNuL2JoNS9sZW8td2ViLW9yYWwtcGsvYXNzZXRzL2RlZmF1bHQtcGxheWVyLkN1Ums2VGZ0LnBuZyIsInJvbGVWaWRlb1NwbGl0T3JkZXIiOiJhbHBoYS1jb2xvciIsImlzU2VsZiI6ZmFsc2V9LCI0Ijp7InNlYXQiOjQsInVzZXJJZCI6IjI5Njk4MzA2NCIsInNvY2lhbCI6MSwidXNlck5hbWUiOiLnjL/lrp04MzA2NCIsImF2YXRhclVybCI6Imh0dHBzOi8vbGVvLW9ubGluZS5mYmNvbnRlbnQuY24vbGVvLWdhbGxlcnkvMTZhOWZkMGVmMmI0N2QxLnBuZyIsImxldmVsIjozLCJwZXRQZW5kYW50SWQiOjk1MjgsInJvbGVWaWRlb1VybCI6Imh0dHBzOi8vbGVvLW9ubGluZS5mYmNvbnRlbnQuY24vbGVvLWNtcy9zdGF0aWMtcmVzb3VyY2VzLzE1MzI3NzEwMTIyMjQzMzk5NjgubXA0Iiwicm9sZUltYWdlVXJsIjoiaHR0cHM6Ly9sZW8uZmJjb250ZW50LmNuL2JoNS9sZW8td2ViLW9yYWwtcGsvYXNzZXRzL2RlZmF1bHQtcGxheWVyLkN1Ums2VGZ0LnBuZyIsInJvbGVQb3N0ZXJVcmwiOiJodHRwczovL2xlby5mYmNvbnRlbnQuY24vYmg1L2xlby13ZWItb3JhbC1way9hc3NldHMvZGVmYXVsdC1wbGF5ZXIuQ3VSazZUZnQucG5nIiwicm9sZVZpZGVvU3BsaXRPcmRlciI6ImFscGhhLWNvbG9yIiwiaXNTZWxmIjpmYWxzZX0sIjUiOnsic2VhdCI6NSwidXNlcklkIjoiMTIzNTgxNTkyIiwic29jaWFsIjoxLCJ1c2VyTmFtZSI6IueMv+WunTgxNTkyIiwiYXZhdGFyVXJsIjoiaHR0cHM6Ly9sZW8tb25saW5lLmZiY29udGVudC5jbi9sZW8tZ2FsbGVyeS8xYTE3N2M5ZjUxNDc4ZWIuanBnIiwibGV2ZWwiOjksInBldFBlbmRhbnRJZCI6OTYxNywicm9sZVZpZGVvVXJsIjoiaHR0cHM6Ly9sZW8tb25saW5lLmZiY29udGVudC5jbi9sZW8tY21zL3N0YXRpYy1yZXNvdXJjZXMvMTUzMTMyMjE4NjM3NjQyOTU2OC5tcDQiLCJyb2xlSW1hZ2VVcmwiOiJodHRwczovL2xlby5mYmNvbnRlbnQuY24vYmg1L2xlby13ZWItb3JhbC1way9hc3NldHMvZGVmYXVsdC1wbGF5ZXIuQ3VSazZUZnQucG5nIiwicm9sZVBvc3RlclVybCI6Imh0dHBzOi8vbGVvLmZiY29udGVudC5jbi9iaDUvbGVvLXdlYi1vcmFsLXBrL2Fzc2V0cy9kZWZhdWx0LXBsYXllci5DdVJrNlRmdC5wbmciLCJyb2xlVmlkZW9TcGxpdE9yZGVyIjoiYWxwaGEtY29sb3IiLCJpc1NlbGYiOmZhbHNlfSwiNiI6eyJzZWF0Ijo2LCJ1c2VySWQiOiIxMTU5MzE4NTUyIiwic29jaWFsIjoxLCJ1c2VyTmFtZSI6IuiQjOWNmk42NjYiLCJhdmF0YXJVcmwiOiJodHRwczovL2xlby1vbmxpbmUuZmJjb250ZW50LmNuL2xlby1nYWxsZXJ5LzFhMTY5NDhkNWNjY2UyZi5qcGciLCJsZXZlbCI6MSwicGV0UGVuZGFudElkIjowLCJyb2xlVmlkZW9VcmwiOiJodHRwczovL2xlby1vbmxpbmUuZmJjb250ZW50LmNuL2xlby1jbXMvc3RhdGljLXJlc291cmNlcy8xNTMyNzA3MDE5MzgwMDg0NzM2Lm1wNCIsInJvbGVJbWFnZVVybCI6Imh0dHBzOi8vbGVvLmZiY29udGVudC5jbi9iaDUvbGVvLXdlYi1vcmFsLXBrL2Fzc2V0cy9kZWZhdWx0LXBsYXllci5DdVJrNlRmdC5wbmciLCJyb2xlUG9zdGVyVXJsIjoiaHR0cHM6Ly9sZW8uZmJjb250ZW50LmNuL2JoNS9sZW8td2ViLW9yYWwtcGsvYXNzZXRzL2RlZmF1bHQtcGxheWVyLkN1Ums2VGZ0LnBuZyIsInJvbGVWaWRlb1NwbGl0T3JkZXIiOiJhbHBoYS1jb2xvciIsImlzU2VsZiI6ZmFsc2V9LCI3Ijp7InNlYXQiOjcsInVzZXJJZCI6IjM3NzEzNTEyOCIsInNvY2lhbCI6MSwidXNlck5hbWUiOiLmiJHlsLHngrjpsbzkvaDmsJTkuI0iLCJhdmF0YXJVcmwiOiJodHRwczovL2xlby1vbmxpbmUuZmJjb250ZW50LmNuL2xlby1nYWxsZXJ5LzE4ZWE0NGQxOTVhYjcxMS5qcGciLCJsZXZlbCI6NiwicGV0UGVuZGFudElkIjo5NTI5LCJyb2xlVmlkZW9VcmwiOiJodHRwczovL2xlby1vbmxpbmUuZmJjb250ZW50LmNuL2xlby1jbXMvc3RhdGljLXJlc291cmNlcy8xNTMyNzcxMDEyNjg5OTA3NzEyLm1wNCIsInJvbGVJbWFnZVVybCI6Imh0dHBzOi8vbGVvLmZiY29udGVudC5jbi9iaDUvbGVvLXdlYi1vcmFsLXBrL2Fzc2V0cy9kZWZhdWx0LXBsYXllci5DdVJrNlRmdC5wbmciLCJyb2xlUG9zdGVyVXJsIjoiaHR0cHM6Ly9sZW8uZmJjb250ZW50LmNuL2JoNS9sZW8td2ViLW9yYWwtcGsvYXNzZXRzL2RlZmF1bHQtcGxheWVyLkN1Ums2VGZ0LnBuZyIsInJvbGVWaWRlb1NwbGl0T3JkZXIiOiJhbHBoYS1jb2xvciIsImlzU2VsZiI6ZmFsc2V9LCI4Ijp7InNlYXQiOjgsInVzZXJJZCI6IjEwODAzNjc2NDAiLCJzb2NpYWwiOjEsInVzZXJOYW1lIjoi5pyI5Lqu5bCP6aW85bmyIiwiYXZhdGFyVXJsIjoiaHR0cHM6Ly9sZW8tb25saW5lLmZiY29udGVudC5jbi9sZW8tZ2FsbGVyeS8xOTc5Y2I2MjlmMDNiYzcuanBnIiwibGV2ZWwiOjMsInBldFBlbmRhbnRJZCI6MCwicm9sZVZpZGVvVXJsIjoiaHR0cHM6Ly9sZW8tb25saW5lLmZiY29udGVudC5jbi9sZW8tY21zL3N0YXRpYy1yZXNvdXJjZXMvMTUzMjcwNzAxOTM4MDA4NDczNi5tcDQiLCJyb2xlSW1hZ2VVcmwiOiJodHRwczovL2xlby5mYmNvbnRlbnQuY24vYmg1L2xlby13ZWItb3JhbC1way9hc3NldHMvZGVmYXVsdC1wbGF5ZXIuQ3VSazZUZnQucG5nIiwicm9sZVBvc3RlclVybCI6Imh0dHBzOi8vbGVvLmZiY29udGVudC5jbi9iaDUvbGVvLXdlYi1vcmFsLXBrL2Fzc2V0cy9kZWZhdWx0LXBsYXllci5DdVJrNlRmdC5wbmciLCJyb2xlVmlkZW9TcGxpdE9yZGVyIjoiYWxwaGEtY29sb3IiLCJpc1NlbGYiOmZhbHNlfX0sImFuYWx5dGljcyI6eyJhY3Rpdml0eVRhZyI6IjIwMjZhdXR1bW5SYWNlIiwiZ3JhZGUiOjcsInJlYWxOdW0iOjIsInNoYWRvd051bSI6Nn0sInVwZGF0ZWRBdCI6MTc5NDM3ODk4MDcwNn0=|__local_pk-new-result-mode-guide=MQ==|__local_pk-new-ui-opponent-pet=eyJwa0lkIjoiODg1NDc3NDEyMDQzODc4NDQwIiwicGVuZGFudElkIjo5NTI5fQ==|item-guide-leo-props-pk-xiaochumozhang=true|__local_623751490_study_group_user_info_for_frog=eyJyaWdodFR5cGUiOjAsInJpZ2h0RW5kVGltZSI6MCwiZ3JhZGUiOjQsImNoaW5lc2VCb29rVmVyc2lvbiI6NjMsIm1hdGhCb29rVmVyc2lvbiI6NTQsIm9idGFpbmVkRXhwIjowLCJtYXRoQ29tbW9uQm9va1ZlcnNpb25TdGF0dXMiOjAsImluQ29udHJhY3QiOmZhbHNlLCJuZXh0UGF5VGltZSI6MH0=|__local_multi-pk-battle-player-resources:last-battle-id=ODg1MTcxNjUyNTcxMzc3Njg1|checkin-goal-push-lastShow=1794451068413|__local_STORAGE_KEY_LAST_PK_ID=ODg1NDc3NDEyMDQzODc4NDQw|checkInGoalChangeDate={"userId":623751490,"date":1794451068389}|item-guide-leo-props-pk-penmozhangyu=true|RATING_PK_WIN_STREAK={"date":"2026-11-12","streak":16}|_oc_s=rum=1&id=d5c51f3a-54b9-4e97-b127-b370ec698d1e&createdAt=1794450849568&expireAt=1794453046730|anti-addiction-last-exercise-time=1794450854271|RATING_CHECKIN_EXPOSURE_DAYS=["2026-11-11","2026-11-12"]|__local__fr_g_v4_={}|__local_lastPlayShowedUseItemAudio=MTc5NDQ1MTA5MzIwOA==|checkInGoalEnterDate={"userId":623751490,"date":1794451067112}|__local_pk-2026-last-math-mode=bXVsdGk=|pk2026-selected-point-oral-13=oral:26
+PKCAP:2026-11-12 10:55:47.335 | JS REQSS 
+PKCAP:2026-11-12 10:55:47.342 | JS ZERO-WAIT installed
+PKCAP:2026-11-12 10:55:47.343 | JS EARLY ready-go compress installed
+PKCAP:2026-11-12 10:55:47.391 | JS REQ1 FETCH POST https://octopus-ingest-cn.zhenguanyu.com/rum/v1/events?ocsource=browser&octags=sdk_version%3A1.3.2%2Capi%3Afetch&client_token=28213f38507c470abf02ddbdd74f62e8&octopus_api_key=28213f38507c470abf02ddbdd74f62e8&clientSDKType=web_sdk&oc-evp-origin-version=1.3.2&oc-evp-origin=browser&oc-request-id=b24f357d-67db-4b30-bbb1-33fce37d89c5&batch_time=1794452147390&application_id=6d7a37b2-5d3a-4d6f-afa8-7b19f814ac77
+PKCAP:2026-11-12 10:55:47.396 | JS REQ1 FETCH POST https://octopus-ingest-cn.zhenguanyu.com/rum/v1/events?ocsource=browser&octags=sdk_version%3A1.3.2%2Capi%3Afetch&client_token=28213f38507c470abf02ddbdd74f62e8&octopus_api_key=28213f38507c470abf02ddbdd74f62e8&clientSDKType=web_sdk&oc-evp-origin-version=1.3.2&oc-evp-origin=browser&oc-request-id=a7e01917-0a5a-4975-90fe-e852b4fec862&batch_time=1794452147395&application_id=6d7a37b2-5d3a-4d6f-afa8-7b19f814ac77
+PKCAP:2026-11-12 10:55:47.400 | JS REQ1 FETCH POST https://octopus-ingest-cn.zhenguanyu.com/rum/v1/events?ocsource=browser&octags=sdk_version%3A1.3.2%2Capi%3Afetch&client_token=28213f38507c470abf02ddbdd74f62e8&octopus_api_key=28213f38507c470abf02ddbdd74f62e8&clientSDKType=web_sdk&oc-evp-origin-version=1.3.2&oc-evp-origin=browser&oc-request-id=de623b75-ca3e-4221-92e7-118bceab197b&batch_time=1794452147400&application_id=6d7a37b2-5d3a-4d6f-afa8-7b19f814ac77
+PKCAP:2026-11-12 10:55:47.505 | JS write #1 ok=0 okcnt=0
+PKCAP:2026-11-12 10:55:47.739 | JS REQ1 XHR GET https://xyks.yuanfudao.com/leo-activity/android/pet/pendant/options?_productId=611&platform=android34&version=3.145.2&vendor=tencent&av=5&sign=a9e95158a1c52cead2f591b62d58bde3&deviceCategory=phone&webviewVersion=131&whRatio=2.06
+PKCAP:2026-11-12 10:55:47.852 | JS write #2 ok=0 okcnt=0
+PKCAP:2026-11-12 10:55:47.856 | JS REQ1 FETCH POST https://octopus-ingest-cn.zhenguanyu.com/rum/v1/events?ocsource=browser&octags=sdk_version%3A1.3.2%2Capi%3Afetch&client_token=28213f38507c470abf02ddbdd74f62e8&octopus_api_key=28213f38507c470abf02ddbdd74f62e8&clientSDKType=web_sdk&oc-evp-origin-version=1.3.2&oc-evp-origin=browser&oc-request-id=f74daab0-48b5-4aaa-a0dc-bdc6aafdbf83&batch_time=1794452147856&application_id=6d7a37b2-5d3a-4d6f-afa8-7b19f814ac77
+PKCAP:2026-11-12 10:55:48.106 | JS write #3 ok=0 okcnt=0
+PKCAP:2026-11-12 10:55:48.199 | JS REQ1 FETCH POST https://octopus-ingest-cn.zhenguanyu.com/rum/v1/events?ocsource=browser&octags=sdk_version%3A1.3.2%2Capi%3Afetch&client_token=28213f38507c470abf02ddbdd74f62e8&octopus_api_key=28213f38507c470abf02ddbdd74f62e8&clientSDKType=web_sdk&oc-evp-origin-version=1.3.2&oc-evp-origin=browser&oc-request-id=c2caa1c6-e482-4193-85c3-f0b21ba4c159&batch_time=1794452148197&application_id=6d7a37b2-5d3a-4d6f-afa8-7b19f814ac77
+PKCAP:2026-11-12 10:55:48.342 | JS LOC https://xyks.yuanfudao.com/bh5/leo-web-oral-pk/school-season-match.html?pointId=2035&pointName=%E4%B8%87%E4%BB%A5%E5%86%85%E6%95%B0%E6%AF%94%E5%A4%A7%E5%B0%8F&gameSessionId=1558&questionCount=10&grade=13&_productId=611&vendor=tencent&phaseId=3&from=yuansoutikousuan&YFD_U=-1747345602049503663&version=3.145.2&siwr=true&keypath=
+PKCAP:2026-11-12 10:55:48.456 | JS write #4 ok=1 okcnt=1
+PKCAP:2026-11-12 10:55:49.281 | JS write #5 ok=1 okcnt=2
+PKCAP:2026-11-12 10:55:50.074 | JS write #6 ok=1 okcnt=3
+PKCAP:2026-11-12 10:55:50.873 | JS write #7 ok=1 okcnt=4
+PKCAP:2026-11-12 10:55:51.688 | JS write #8 ok=1 okcnt=5
+PKCAP:2026-11-12 10:55:52.476 | JS write #9 ok=1 okcnt=6
+PKCAP:2026-11-12 10:55:53.270 | JS write #10 ok=1 okcnt=7
+PKCAP:2026-11-12 10:55:54.086 | JS write #11 ok=1 okcnt=8
+PKCAP:2026-11-12 10:56:09.662 | REQ GET https://xyks.yuanfudao.com/leo-star/android/exercise/props/checkin/protect/homepage/result?_productId=611&platform=android34&version=3.145.2&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=fc45a1da8fba4cd9c61ae1dbe2359353 -> 200
+PKCAP:2026-11-12 10:56:09.663 | REQH leo-client-trace-id: r4p5eybt0nd8vlc20svl
+PKCAP:2026-11-12 10:56:09.663 | REQH default-namespace-sw8: MQ==-cjRwNWV5YnQwbmQ4dmxjMjBzdmw=-MA==-0-X19PX1JfVF9f-UF9J-UF9F-SV9Q
+PKCAP:2026-11-12 10:56:09.663 | REQH User-Agent: Leo/3.145.2 (HONORELZ-AN10; Android 14; Scale/3.00)
+PKCAP:2026-11-12 10:56:09.663 | REQH x-shepherd-did: DUcQeOjU71a2CBsqifH5VYmGHNyI2E4i8tg2
+PKCAP:2026-11-12 10:56:09.663 | REQH x-shepherd-sessionid: 618a9208-f247-4155-9a72-3bc057bbddf6
+PKCAP:2026-11-12 10:56:09.663 | REQH Cookie: ks_deviceid=359374231; ks_sess=iCPVZDoKEo9+JpJPVuknhV9D0amaYlbRTN4WojmqWoe830mbAvvZLLVkiOt64+vT; ks_persistent=OULPWPUA1g14bXutSw1tCWzMQqhr9tBaZ7DI0PyGcrW27MJz+S71JaLcJm30I6qeLOYeVk5Nt2iiF5Os5MjlCqbZ//vIsm4XgJ55SKIs5KQ=; persistent=jqmHJCnQ2Erh9HiWEA9QDizWmDEiGxMEkbLGy2nQasm2m0jK1h6esphv1OhasVD6ILHbVrj8AJa/AfCMWdNeCigYRIDyd7HKiTqptEAAHiI=; sid=4533489332513376056; ks_r=mSK08EuNXQ+n16TBjjz+y0o1w4oP...
+PKCAP:2026-11-12 10:56:09.663 | RESPH server: openresty
+PKCAP:2026-11-12 10:56:09.663 | RESPH date: Thu, 12 Nov 2026 02:56:10 GMT
+PKCAP:2026-11-12 10:56:09.663 | RESPH content-type: application/json;charset=UTF-8
+PKCAP:2026-11-12 10:56:09.663 | RESPH vary: Accept-Encoding
+PKCAP:2026-11-12 10:56:09.663 | RESPH x-yfd-trace-id: r4p5eybt0nd8vlc20svl
+PKCAP:2026-11-12 10:56:09.663 | RESPH x-leo-srv-trace-id: r4p5eybt0nd8vlc20svl
+PKCAP:2026-11-12 10:56:09.663 | RESPH x-leo-srv-host: leo-star-7678fffd66-zjrz5
+PKCAP:2026-11-12 10:56:09.664 | RESPH x-leo-srv-ip: 10.67.29.224
+PKCAP:2026-11-12 10:56:09.664 | RESPH x-leo-srv-resp-id: 1794452170231
+PKCAP:2026-11-12 10:56:09.664 | RESPH x-xyks-rec-timestamp: 1794452170231
+PKCAP:2026-11-12 10:56:09.664 | RESPH x-xyks-res-timestamp: 1794452170235
+PKCAP:2026-11-12 10:56:09.664 | RESPH x-xyks-req-timestamp: 0
+PKCAP:2026-11-12 10:56:09.664 | RESPH x-envoy-upstream-service-time: 8
+PKCAP:2026-11-12 10:56:09.664 | RESPH x-yfd-service: leo-star
+PKCAP:2026-11-12 10:56:09.664 | RESPH x-yfd-backend: gateway
+PKCAP:2026-11-12 10:56:09.664 | RESPH x-yfd-backend-ns: gw-vhost-online
+PKCAP:2026-11-12 10:56:09.664 | RESPH strict-transport-security: max-age=63072000; includeSubdomains; preload
+PKCAP:2026-11-12 10:56:09.664 | RESPH x-frame-options: DENY
+PKCAP:2026-11-12 10:56:09.664 | RESPH x-content-type-options: nosniff
+PKCAP:2026-11-12 10:56:09.718 | REQ GET https://xyks.yuanfudao.com/leo-star/android/exercise/homepage?_productId=611&platform=android34&version=3.145.2&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=b3acc70d73074e0847eef7ae6b269df7 -> 200
+PKCAP:2026-11-12 10:56:09.718 | REQH leo-client-trace-id: sbrqvbkp2azr6glxu4rd
+PKCAP:2026-11-12 10:56:09.719 | REQH default-namespace-sw8: MQ==-c2JycXZia3AyYXpyNmdseHU0cmQ=-MA==-0-X19PX1JfVF9f-UF9J-UF9F-SV9Q
+PKCAP:2026-11-12 10:56:09.719 | REQH User-Agent: Leo/3.145.2 (HONORELZ-AN10; Android 14; Scale/3.00)
+PKCAP:2026-11-12 10:56:09.719 | REQH x-shepherd-did: DUcQeOjU71a2CBsqifH5VYmGHNyI2E4i8tg2
+PKCAP:2026-11-12 10:56:09.719 | REQH x-shepherd-sessionid: 618a9208-f247-4155-9a72-3bc057bbddf6
+PKCAP:2026-11-12 10:56:09.719 | REQH Cookie: ks_deviceid=359374231; ks_sess=iCPVZDoKEo9+JpJPVuknhV9D0amaYlbRTN4WojmqWoe830mbAvvZLLVkiOt64+vT; ks_persistent=OULPWPUA1g14bXutSw1tCWzMQqhr9tBaZ7DI0PyGcrW27MJz+S71JaLcJm30I6qeLOYeVk5Nt2iiF5Os5MjlCqbZ//vIsm4XgJ55SKIs5KQ=; persistent=jqmHJCnQ2Erh9HiWEA9QDizWmDEiGxMEkbLGy2nQasm2m0jK1h6esphv1OhasVD6ILHbVrj8AJa/AfCMWdNeCigYRIDyd7HKiTqptEAAHiI=; sid=4533489332513376056; ks_r=mSK08EuNXQ+n16TBjjz+y0o1w4oP...
+PKCAP:2026-11-12 10:56:09.719 | RESPH server: openresty
+PKCAP:2026-11-12 10:56:09.720 | RESPH date: Thu, 12 Nov 2026 02:56:10 GMT
+PKCAP:2026-11-12 10:56:09.720 | RESPH content-type: application/json;charset=UTF-8
+PKCAP:2026-11-12 10:56:09.720 | RESPH vary: Accept-Encoding
+PKCAP:2026-11-12 10:56:09.720 | RESPH x-yfd-trace-id: sbrqvbkp2azr6glxu4rd
+PKCAP:2026-11-12 10:56:09.720 | RESPH x-leo-srv-trace-id: sbrqvbkp2azr6glxu4rd
+PKCAP:2026-11-12 10:56:09.720 | RESPH x-leo-srv-host: leo-star-7678fffd66-zjrz5
+PKCAP:2026-11-12 10:56:09.720 | REQ POST https://xyks.yuanfudao.com/leo-star/android/exercise/active/info?_productId=611&platform=android34&version=3.145.2&vendor=tencent&deviceCategory=phone&av=5&webviewVersion=131&whRatio=2.06&isBackground=0&sign=322500f630aa436f5f813ca5c21bc43c -> 200
+PKCAP:2026-11-12 10:56:09.721 | RESPH x-leo-srv-ip: 10.67.29.224
+PKCAP:2026-11-12 10:56:09.721 | RESPH x-leo-srv-resp-id: 1794452170281
+PKCAP:2026-11-12 10:56:09.721 | REQH leo-client-trace-id: zx9k6x8gm2c6x4qnp7xw
+PKCAP:2026-11-12 10:56:09.721 | RESPH rest-api-wrapper-status: true
+PKCAP:2026-11-12 10:56:09.721 | REQH default-namespace-sw8: MQ==-eng5azZ4OGdtMmM2eDRxbnA3eHc=-MA==-0-X19PX1JfVF9f-UF9J-UF9F-SV9Q
+PKCAP:2026-11-12 10:56:09.722 | RESPH x-xyks-rec-timestamp: 1794452170281
+PKCAP:2026-11-12 10:56:09.722 | REQH User-Agent: Leo/3.145.2 (HONORELZ-AN10; Android 14; Scale/3.00)
+PKCAP:2026-11-12 10:56:09.722 | REQH x-shepherd-did: DUcQeOjU71a2CBsqifH5VYmGHNyI2E4i8tg2
+PKCAP:2026-11-12 10:56:09.722 | RESPH x-xyks-res-timestamp: 1794452170289
+PKCAP:2026-11-12 10:56:09.722 | REQH x-shepherd-sessionid: 618a9208-f247-4155-9a72-3bc057bbddf6
+PKCAP:2026-11-12 10:56:09.723 | RESPH x-xyks-req-timestamp: 0
+PKCAP:2026-11-12 10:56:09.723 | REQH Cookie: ks_deviceid=359374231; ks_sess=iCPVZDoKEo9+JpJPVuknhV9D0amaYlbRTN4WojmqWoe830mbAvvZLLVkiOt64+vT; ks_persistent=OULPWPUA1g14bXutSw1tCWzMQqhr9tBaZ7DI0PyGcrW27MJz+S71JaLcJm30I6qeLOYeVk5Nt2iiF5Os5MjlCqbZ//vIsm4XgJ55SKIs5KQ=; persistent=jqmHJCnQ2Erh9HiWEA9QDizWmDEiGxMEkbLGy2nQasm2m0jK1h6esphv1OhasVD6ILHbVrj8AJa/AfCMWdNeCigYRIDyd7HKiTqptEAAHiI=; sid=4533489332513376056; ks_r=mSK08EuNXQ+n16TBjjz+y0o1w4oP...
+PKCAP:2026-11-12 10:56:09.723 | RESPH x-envoy-upstream-service-time: 12
+PKCAP:2026-11-12 10:56:09.723 | RESPH server: openresty
+PKCAP:2026-11-12 10:56:09.723 | RESPH x-yfd-service: leo-star
+PKCAP:2026-11-12 10:56:09.724 | RESPH date: Thu, 12 Nov 2026 02:56:10 GMT
+PKCAP:2026-11-12 10:56:09.724 | RESPH content-type: application/json;charset=UTF-8
+PKCAP:2026-11-12 10:56:09.724 | RESPH vary: Accept-Encoding
+PKCAP:2026-11-12 10:56:09.724 | RESPH x-yfd-trace-id: zx9k6x8gm2c6x4qnp7xw
+PKCAP:2026-11-12 10:56:09.724 | RESPH x-leo-srv-trace-id: zx9k6x8gm2c6x4qnp7xw
+PKCAP:2026-11-12 10:56:09.724 | RESPH x-leo-srv-host: leo-star-7678fffd66-gs9wq
+PKCAP:2026-11-12 10:56:09.724 | RESPH x-leo-srv-ip: 10.67.33.235
+PKCAP:2026-11-12 10:56:09.725 | RESPH x-leo-srv-resp-id: 1794452170296
+PKCAP:2026-11-12 10:56:09.725 | RESPH x-xyks-rec-timestamp: 1794452170296
+PKCAP:2026-11-12 10:56:09.726 | RESPH x-xyks-res-timestamp: 1794452170307
+PKCAP:2026-11-12 10:56:09.726 | RESPH x-xyks-req-timestamp: 0
+PKCAP:2026-11-12 10:56:09.726 | RESPH x-envoy-upstream-service-time: 13
+PKCAP:2026-11-12 10:56:09.726 | RESPH x-yfd-service: leo-star
+PKCAP:2026-11-12 10:56:09.727 | RESPH x-yfd-backend: gateway
+PKCAP:2026-11-12 10:56:09.727 | RESPH x-yfd-backend: gateway
+PKCAP:2026-11-12 10:56:09.727 | RESPH x-yfd-backend-ns: gw-vhost-online
+PKCAP:2026-11-12 10:56:09.727 | RESPH strict-transport-security: max-age=63072000; includeSubdomains; preload
+PKCAP:2026-11-12 10:56:09.727 | RESPH x-frame-options: DENY
+PKCAP:2026-11-12 10:56:09.727 | RESPH x-content-type-options: nosniff
+PKCAP:2026-11-12 10:56:09.728 | RESPH x-yfd-backend-ns: gw-vhost-online
+PKCAP:2026-11-12 10:56:09.728 | RESPH strict-transport-security: max-age=63072000; includeSubdomains; preload
+PKCAP:2026-11-12 10:56:09.728 | RESPH x-frame-options: DENY
+PKCAP:2026-11-12 10:56:09.728 | RESPH x-content-type-options: nosniff
