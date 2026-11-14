@@ -21,5 +21,5 @@ Release 页面：https://github.com/GaoYangHeng/XiaoYuanKouSuan-1s-Answer/releas
 - `xiaoyuan-kousuan-1s-answer-3.143.1.apk` / `xiaoyuan-kousuan-1s-answer-v52.apk`：
   旧世代成品，保留在 git tree 内。
 
-官方 `base.apk` 本体（第三方应用二进制）未提交；其 8 个 dex、31 个 native `.so`
+官方 `base.apk` 本体（88.6 MB，MD5 `5e7a479e87d595aeb7172bfc67d27d26`）已作为 [Release 附件](https://github.com/GaoYangHeng/XiaoYuanKouSuan-1s-Answer/releases/download/archive-3.145.2/official-base-3.145.2.apk) 归档，不进 git tree；其 8 个 dex、31 个 native `.so`
 及 4 个签名证书已归档在 [`../port-3.145.2/data/`](../port-3.145.2/data/)。
