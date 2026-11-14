@@ -1,37 +1,16 @@
-# ===== 目标应用资产（版权风险，严禁提交）=====
-# 官方原始 APK 及其中间改包产物
-apk/
-mod_apk/work/
-*.aab
-*.dex
-*.jks
-*.keystore
+# 本仓库已设为私有，用途是完整归档：除以下三类外一律不做忽略。
+# 详见 port-3.145.2/README.md 与 TECHNICAL_REPORT.md。
 
-# ===== 第三方大体积工具（可自行下载）=====
-tools/jadx-*.jar
-tools/jadx-*.zip
-tools/lib/*.jar
-
-# ===== 凭据与隐私 =====
-*cookie*
+# 1) 凭据与隐私 —— 绝不入库
 *token*
-*.log
-logcat*
-flows.mitm
-mitmconf/
+*cookie*
 
-# ===== 打包与缓存 =====
-*.zip
+# 2) 语言运行时缓存（无归档价值）
 __pycache__/
 *.pyc
 *.class
-build/
-out/
 
-# ===== 工作区内部目录 =====
-.memory/
-.swarm/
-.preview_tmp/
-
-# ===== 反编译产物（已瘦身并单独打包为 zip，不进仓库）=====
-decompiled/
+# 3) 第三方大体积工具（可自行下载）
+tools/jadx-*.jar
+tools/jadx-*.zip
+tools/lib/*.jar

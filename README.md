@@ -5,6 +5,7 @@
 > 目标应用：`com.fenbi.android.leo`（当前成品 **3.143.1**；旧版 v52 / 3.141.1 仍保留在 `release/`）
 > 版本变更见 [CHANGELOG.md](CHANGELOG.md)
 > 完整逆向产物：反编译源码、Native 分析脚本、改包工程、成品 APK 与技术报告。
+> **3.145.2 世代完整归档（2026-11-14）**：[`port-3.145.2/`](port-3.145.2/README.md) ｜ [超详细技术报告](port-3.145.2/TECHNICAL_REPORT.md) ｜ [成品 APK](release/xiaoyuan-kousuan-1s-answer-3.145.2-before-honor.apk)
 
 ---
 
@@ -169,4 +170,27 @@ flowchart LR
 
 完整声明见 [`opensource/DISCLAIMER.md`](opensource/DISCLAIMER.md)。
 
+---
 
+## 3.145.2 世代完整归档（2026-11-14）
+
+这一代是把外挂从 3.143.1（armeabi-v7a）移植到官方 **3.145.2（仅 arm64-v8a）** 之后的产物，
+全部资料集中在 [`port-3.145.2/`](port-3.145.2/README.md)：
+
+| 内容 | 位置 |
+| --- | --- |
+| 超详细技术报告（12 章 + 3 附录） | [`port-3.145.2/TECHNICAL_REPORT.md`](port-3.145.2/TECHNICAL_REPORT.md) |
+| 稳定版成品（荣耀安全组件改动前） | [`release/xiaoyuan-kousuan-1s-answer-3.145.2-before-honor.apk`](release/xiaoyuan-kousuan-1s-answer-3.145.2-before-honor.apk) |
+| 零改动仅重签对照包 | [`release/control_resigned_only.apk`](release/control_resigned_only.apk) |
+| 实际编译的 Java 源 + 构建脚本 | `port-3.145.2/src/`、`port-3.145.2/scripts/` |
+| 相对官方的 smali 改动与 unified diff | `port-3.145.2/smali-patches/` |
+| 全量反编译（稳定版 9 dex + 官方 8 dex） | `port-3.145.2/decompiled/` |
+| H5 逆向、四路独立审计、native 反汇编 | `port-3.145.2/research/` |
+| 真机截图、运行日志、效果索引 | `port-3.145.2/effects/` |
+| 官方 dex / native so / 全部 APK 哈希 | `port-3.145.2/data/` |
+
+**状态说明**：稳定版口算 PK 功能完整、木马画像已清除、真机能装能跑，
+但 **2026-11-14 复测时登录进不去**，未修复；换证书规避荣耀判毒与登录故障之间的因果链
+在报告第 6、7 章有完整记录。归档目的为留档与回退基线，不代表可直接投入使用。
+
+本目录与根 `mod_apk/`、`TECHNICAL_REPORT.md`（3.143.1 世代）互不覆盖，请按世代区分。

@@ -1,0 +1,7 @@
+*.apk   -diff -merge -text
+*.so    -diff -merge -text
+*.dex   -diff -merge -text
+*.zip   -diff -merge -text
+*.jks   -diff -merge -text
+*.png   -diff -merge -text
+*.jpg   -diff -merge -text
