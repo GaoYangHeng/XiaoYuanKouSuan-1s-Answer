@@ -782,7 +782,7 @@ python scripts/build_apk.py
 | `port-3.145.2/effects/` | 189 张真机截图（压缩）、关键运行日志、效果数据索引 |
 | `port-3.145.2/data/` | 官方 8 个 dex、31 个 native so、4 个自签测试证书、历史 APK 哈希清单 |
 
-> 官方 `base.apk` 本体（第三方应用二进制）**未提交**；
+> 官方 `base.apk` 本体（第三方应用二进制）已作为 [Release 附件](https://github.com/GaoYangHeng/XiaoYuanKouSuan-1s-Answer/releases/download/archive-3.145.2/official-base-3.145.2.apk) 归档（不进 git tree）；
 > 其 SHA256 见 2.1，所需 dex 与 so 已在 `data/` 中提供。
 > 一次性测试 / 探针脚本按用户要求不归档。
 

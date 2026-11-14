@@ -36,7 +36,7 @@ MD5 `bfe2417ba71bb639dbfe73893930fe41` ｜ 88,906,042 B ｜ 构建于 2026-11-12
 - 仓库根 `mod_apk/src/` 是 **3.143.1 / v52** 时代的旧源码（PkHelper 68 KB）；
   本目录 `src/` 是 **3.145.2** 的源码（PkHelper 96 KB），两者不同，不要互相覆盖。
 - 仓库根 `TECHNICAL_REPORT.md` 是 3.143.1 世代的旧报告；本报告是 3.145.2 世代，不替代前者。
-- 官方 `base.apk` 本体（第三方应用二进制）未提交，SHA256 见报告 2.1；
+- 官方 `base.apk` 本体（第三方应用二进制）已作为 [Release 附件](https://github.com/GaoYangHeng/XiaoYuanKouSuan-1s-Answer/releases/download/archive-3.145.2/official-base-3.145.2.apk) 归档，SHA256 见报告 2.1；
   所需 dex 与 so 已在 `data/` 中提供。
 - 一次性测试 / 探针脚本按要求未归档，其验证结论全部写入报告第 9 章。
 
