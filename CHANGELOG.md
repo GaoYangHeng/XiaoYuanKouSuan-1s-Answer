@@ -11,7 +11,7 @@
 - 成品 [`release/xiaoyuan-kousuan-1s-answer-3.145.2-before-honor.apk`](release/xiaoyuan-kousuan-1s-answer-3.145.2-before-honor.apk)：
   MD5 `bfe2417ba71bb639dbfe73893930fe41`，88,906,042 B，9 dex，`pktest.jks` v2+v3。
   这是「为兼容荣耀安全组件做 A 方案 / 换证书 / 合并 dex」之前的最后一个版本。
-- 对照包 [`release/control_resigned_only.apk`](release/control_resigned_only.apk)：
+- 对照包 [`control_resigned_only.apk`](https://github.com/GaoYangHeng/XiaoYuanKouSuan-1s-Answer/releases/download/archive-3.145.2/control_resigned_only.apk)：
   官方 `base.apk` 6,974 条目逐字节零改动，仅用 `leomath.jks` 重签，用于隔离「仅重签名」变量。
 - 功能：1v1 / 8 人竞速（含 `school-season-match.html`）/ 道具乱斗（`item-oral.html`）/ 巅峰对决四种模式；
   `ZERO_WAIT_JS` 掐掉切题等待、多点弯曲手写笔迹；沙箱 20/20 全对，整局 1.0~1.7 s。

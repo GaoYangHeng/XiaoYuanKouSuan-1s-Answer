@@ -28,7 +28,7 @@ MD5 `bfe2417ba71bb639dbfe73893930fe41` ｜ 88,906,042 B ｜ 构建于 2026-11-12
 | `effects/` | 189 张真机截图、18 份原始运行日志，各带索引 |
 | `data/` | 官方 8 个 dex、31 个 native so、4 个自签测试证书、全部历史 APK 哈希清单 |
 
-另有对照包 [`../release/control_resigned_only.apk`](../release/control_resigned_only.apk)：
+另有对照包 [`control_resigned_only.apk`](https://github.com/GaoYangHeng/XiaoYuanKouSuan-1s-Answer/releases/download/archive-3.145.2/control_resigned_only.apk)：
 官方 `base.apk` 6,974 个条目逐字节零改动，仅用 `leomath.jks` 重签，用于隔离「仅重签名」变量。
 
 ## 与其它目录的关系

@@ -181,7 +181,7 @@ flowchart LR
 | --- | --- |
 | 超详细技术报告（12 章 + 3 附录） | [`port-3.145.2/TECHNICAL_REPORT.md`](port-3.145.2/TECHNICAL_REPORT.md) |
 | 稳定版成品（荣耀安全组件改动前） | [`release/xiaoyuan-kousuan-1s-answer-3.145.2-before-honor.apk`](release/xiaoyuan-kousuan-1s-answer-3.145.2-before-honor.apk) |
-| 零改动仅重签对照包 | [`release/control_resigned_only.apk`](release/control_resigned_only.apk) |
+| 零改动仅重签对照包 | [`control_resigned_only.apk`](https://github.com/GaoYangHeng/XiaoYuanKouSuan-1s-Answer/releases/download/archive-3.145.2/control_resigned_only.apk) |
 | 实际编译的 Java 源 + 构建脚本 | `port-3.145.2/src/`、`port-3.145.2/scripts/` |
 | 相对官方的 smali 改动与 unified diff | `port-3.145.2/smali-patches/` |
 | 全量反编译（稳定版 9 dex + 官方 8 dex） | `port-3.145.2/decompiled/` |

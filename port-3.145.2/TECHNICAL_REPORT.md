@@ -2,6 +2,7 @@
 
 > 归档日期：2026-11-14　　工作区：`F:/QODER/work/xyks-port`
 > 对应成品：`release/xiaoyuan-kousuan-1s-answer-3.145.2-before-honor.apk`
+> 两个 3.145.2 二进制同时作为 [Release 附件](https://github.com/GaoYangHeng/XiaoYuanKouSuan-1s-Answer/releases/download/archive-3.145.2/) 提供（GitHub 对 >50MB 文件建议走 Release/LFS）。
 > MD5 `bfe2417ba71bb639dbfe73893930fe41`　　大小 88,906,042 B
 >
 > 本报告是**工程全过程记录**，包含已证实的结论、被实测推翻的错误结论、以及至今未解决的问题。
@@ -769,7 +770,7 @@ python scripts/build_apk.py
 | 路径 | 内容 |
 | --- | --- |
 | `release/xiaoyuan-kousuan-1s-answer-3.145.2-before-honor.apk` | 稳定版成品（88.9 MB） |
-| `release/control_resigned_only.apk` | 官方零改动、仅重签的对照包（88.1 MB） |
+| `control_resigned_only.apk`（Release 附件） | 官方零改动、仅重签的对照包（88.1 MB） |
 | `port-3.145.2/README.md` | 归档总入口与目录导航 |
 | `port-3.145.2/TECHNICAL_REPORT.md` | 本报告 |
 | `port-3.145.2/MANIFEST.json` | 逐文件哈希、证书、dex 差异、so 补丁字节 |
